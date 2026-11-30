@@ -26,22 +26,22 @@ androidJunkCode {
             stringCount =  141
         }
     }
-}            
+}
 
 xmlClassGuard {
     mappingFile = file("xml-class-mapping.txt")
     //更改manifest文件的package属性，即包名
     packageChange = [
-                 "com.deploy"  : "nmu.qaki.mxft",
-                 "com.p.b"  : "nmu.rzxr.uik",
-                ]
+            "com.deploy"  : "nmu.qaki.mxft",
+            "com.p.b"  : "nmu.rzxr.uik",
+    ]
     //移动目录
     moveDir = [
-           "com.p.b.master"                                 : "nmu.izv.nehuu",
-           "com.p.b.op"                                        : "nmu.emut.xvlv",
+            "com.p.b.master"                                 : "nmu.izv.nehuu",
+            "com.p.b.op"                                        : "nmu.emut.xvlv",
             "com.p.b.base_api_net"  : "nmu.dveni.qgq",
             "com.p.b.pl223"         : "nmu.cha.yplj",
-           ]
+    ]
 }
 
 // 加入dex混淆配置
@@ -77,11 +77,11 @@ android {
         additionalParameters "--no-version-vectors"
     }
     defaultConfig {
-        applicationId "com.yszhiq.quanyesushisaomiaotong"
+        applicationId "com.saowen.magicdoc"
         minSdk 26
         targetSdk 36
-        versionCode 4
-        versionName "1.0.4"
+        versionCode 5
+        versionName "1.0.5"
         ndk {
             // MMKV 2.x 仅提供 64 位 so，同时避免生成不完整的 32 位安装包。
             abiFilters 'arm64-v8a'
@@ -102,15 +102,15 @@ android {
     ndkVersion "28.0.12433566"
     signingConfigs {
         release {
-            keyAlias 'quanyesushisaomiaotong'
+            keyAlias 'magnisee'
             keyPassword '123456'
-            storeFile file('quanyesushisaomiaotong.jks')
+            storeFile file('magnisee.jks')
             storePassword '123456'
         }
         debug {
-            keyAlias 'quanyesushisaomiaotong'
+            keyAlias 'magnisee'
             keyPassword '123456'
-            storeFile file('quanyesushisaomiaotong.jks')
+            storeFile file('magnisee.jks')
             storePassword '123456'
         }
     }

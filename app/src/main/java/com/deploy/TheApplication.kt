@@ -58,7 +58,6 @@ class TheApplication : Application(), OverseaAppHost {
     }
 
     override fun initKeepPower(app: Application) {
-        StartUtils.init(app)
     }
 }
 
