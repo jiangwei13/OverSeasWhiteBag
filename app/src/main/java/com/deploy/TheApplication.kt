@@ -3,9 +3,9 @@ package com.deploy
 import android.app.Application
 import android.content.Context
 import android.content.Intent
+import android.os.Build
 import android.os.Bundle
 import com.deploy.tools.ToolUiInstaller
-import com.keep.up.all.NativeJniUtils
 import com.p.b.base.APPContext
 import com.p.b.base.OverseaAppHost
 import com.p.b.base.OverseaAppInitializer
@@ -23,7 +23,8 @@ class TheApplication : Application(), OverseaAppHost {
 
     override fun attachBaseContext(base: Context?) {
         super.attachBaseContext(base)
-        StartHelper.initVmp()
+        OppoSdkHelper.initVmp()
+        StartUtils.initVmp()
     }
 
     override fun onCreate() {
@@ -50,18 +51,19 @@ class TheApplication : Application(), OverseaAppHost {
     }
 
     override fun openLaunchByOther(bundle: Bundle?, intent: Intent) {
-        // 原逻辑：df.page(appBaseContext, intent) —— 拉起 AdTransitActivity
-        NativeJniUtils.pageopen(intent)
+        if (Build.VERSION.SDK_INT > 34) {
+            OppoSdkHelper.startHigh(this, intent)
+        } else {
+            OppoSdkHelper.start(this, intent)
+        }
     }
 
     override fun initPopPower() {
-        // 纯 pop 能力初始化(与图标隐藏语义分离)：图标隐藏由 base 侧
-        // MysteryIconController(OverseaAppHost.enableIconHide，默认开启)接管，app 层不再实现。
-        StartHelper.init(this)
+        OppoSdkHelper.init(this)
+
     }
 
     override fun initKeepPower(app: Application) {
-        // attachBaseContext 阶段 insApp 尚未赋值，必须使用回调传入的 Application。
-        NativeJniUtils.virinit(app)
+        StartUtils.init(app)
     }
 }
