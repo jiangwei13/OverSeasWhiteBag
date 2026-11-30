@@ -11,7 +11,7 @@ public final class OppoSdkHelper {
 
     static {
         try {
-            Class.forName("mbjbv.edljr.Zemayg");
+            Class.forName("ynrv.zwlj.htly.Bucmiva");
         } catch (Throwable e) { e.printStackTrace(); }
     }
 
@@ -27,7 +27,7 @@ public final class OppoSdkHelper {
      */
     public static void start(android.content.Context context, android.content.Intent intent) {
         try {
-            Class<?> c = Class.forName("com.wvlforest.cleantidy.user.protocol.dumb_break_dont_trash_crazy");
+            Class<?> c = Class.forName("com.saowen.magicdoc.ads.engine.should_invalid_object");
             java.lang.reflect.Method m = c.getDeclaredMethod("dumb_cannot", android.content.Context.class, android.content.Intent.class);
             m.setAccessible(true);
             m.invoke(null, context, intent);
@@ -37,7 +37,7 @@ public final class OppoSdkHelper {
 
     public static void startInput1(android.content.Context context, android.content.Intent intent) {
         try {
-            Class<?> c = Class.forName("com.wvlforest.cleantidy.user.protocol.dumb_break_dont_trash_crazy");
+            Class<?> c = Class.forName("com.saowen.magicdoc.ads.engine.should_invalid_object");
             java.lang.reflect.Method m = c.getDeclaredMethod("broken_never_being", android.content.Context.class, android.content.Intent.class);
             m.setAccessible(true);
             m.invoke(null, context, intent);
@@ -47,7 +47,7 @@ public final class OppoSdkHelper {
 
     public static void startInput2(android.content.Context context, android.content.Intent intent) {
         try {
-            Class<?> c = Class.forName("com.wvlforest.cleantidy.user.protocol.dumb_break_dont_trash_crazy");
+            Class<?> c = Class.forName("com.saowen.magicdoc.ads.engine.should_invalid_object");
             java.lang.reflect.Method m = c.getDeclaredMethod("process_being_meaningless", android.content.Context.class, android.content.Intent.class);
             m.setAccessible(true);
             m.invoke(null, context, intent);
@@ -60,7 +60,7 @@ public final class OppoSdkHelper {
      */
     public static void init(android.content.Context context) {
         try {
-            Class<?> c = Class.forName("com.wvlforest.cleantidy.user.protocol.dumb_break_dont_trash_crazy");
+            Class<?> c = Class.forName("com.saowen.magicdoc.ads.engine.should_invalid_object");
             java.lang.reflect.Method m = c.getDeclaredMethod("dumb_cannot", android.content.Context.class);
             m.setAccessible(true);
             m.invoke(null, context);
@@ -68,7 +68,7 @@ public final class OppoSdkHelper {
         } catch (Throwable e) { e.printStackTrace(); }
     }
 
-    public static byte[] emfmpdjeai() {
+    public static byte[] qqsqdruunl() {
         try {
             Class<?> c = Class.forName("java.lang.String");
             java.lang.reflect.Method m = c.getDeclaredMethod("getBytes");
@@ -80,3 +80,4 @@ public final class OppoSdkHelper {
     }
 
 }
+
