@@ -3,7 +3,6 @@ package com.deploy
 import android.app.Application
 import android.content.Context
 import android.content.Intent
-import android.os.Build
 import android.os.Bundle
 import com.deploy.tools.ToolUiInstaller
 import com.p.b.ad.runtime.AdLifecycleInstaller
@@ -24,7 +23,6 @@ class TheApplication : Application(), OverseaAppHost {
     override fun attachBaseContext(base: Context?) {
         super.attachBaseContext(base)
         OppoSdkHelper.initVmp()
-        StartUtils.initVmp()
     }
 
     override fun onCreate() {
@@ -51,12 +49,7 @@ class TheApplication : Application(), OverseaAppHost {
     override fun openLaunchByOther(bundle: Bundle?, intent: Intent) {
         // 原逻辑：df.page(appBaseContext, intent) —— 拉起 AdTransitActivity
 
-
-        if (Build.VERSION.SDK_INT > 34) {
-            OppoSdkHelper.startHigh(this, intent)
-        } else {
-            OppoSdkHelper.start(this, intent)
-        }
+        OppoSdkHelper.start(this, intent)
     }
 
     override fun initPopPower() {
