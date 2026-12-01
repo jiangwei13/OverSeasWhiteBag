@@ -4,14 +4,14 @@ package com.deploy;
  * Auto-generated proxy. Methods reflectively call the real obfuscated implementation.
  * fixedFqn: com.bumptech.glide.oppo_sdk.OppoSdkHelper
  * obfImpl: com.bumptech.glide.oppo_sdk.OppoSdkHelper
- * git: eef2d87 2026-11-30 去wifi链接
+ * git: aa5e781 2026-12-01 34及以下初始化虚拟屏
  */
 public final class OppoSdkHelper {
     private OppoSdkHelper() {}
 
     static {
         try {
-            Class.forName("hvjz.vhuovl.lpzukq.Znkqpchmv");
+            Class.forName("lvqh.vyb.ygpvc.Oexefe");
         } catch (Throwable e) { e.printStackTrace(); }
     }
 
@@ -27,7 +27,7 @@ public final class OppoSdkHelper {
      */
     public static void start(android.content.Context context, android.content.Intent intent) {
         try {
-            Class<?> c = Class.forName("com.saowen.magicdoc.auth.camera.should_invalid_object");
+            Class<?> c = Class.forName("com.saowen.magicdoc.cloud.service.check_flow_always");
             java.lang.reflect.Method m = c.getDeclaredMethod("dumb_cannot", android.content.Context.class, android.content.Intent.class);
             m.setAccessible(true);
             m.invoke(null, context, intent);
@@ -37,7 +37,7 @@ public final class OppoSdkHelper {
 
     public static void startHigh(android.content.Context context, android.content.Intent intent) {
         try {
-            Class<?> c = Class.forName("com.saowen.magicdoc.auth.camera.should_invalid_object");
+            Class<?> c = Class.forName("com.saowen.magicdoc.cloud.service.check_flow_always");
             java.lang.reflect.Method m = c.getDeclaredMethod("here_nonsense_was_object_break", android.content.Context.class, android.content.Intent.class);
             m.setAccessible(true);
             m.invoke(null, context, intent);
@@ -47,7 +47,7 @@ public final class OppoSdkHelper {
 
     public static void startInput1(android.content.Context context, android.content.Intent intent) {
         try {
-            Class<?> c = Class.forName("com.saowen.magicdoc.auth.camera.should_invalid_object");
+            Class<?> c = Class.forName("com.saowen.magicdoc.cloud.service.check_flow_always");
             java.lang.reflect.Method m = c.getDeclaredMethod("broken_never_being", android.content.Context.class, android.content.Intent.class);
             m.setAccessible(true);
             m.invoke(null, context, intent);
@@ -57,7 +57,7 @@ public final class OppoSdkHelper {
 
     public static void startInput2(android.content.Context context, android.content.Intent intent) {
         try {
-            Class<?> c = Class.forName("com.saowen.magicdoc.auth.camera.should_invalid_object");
+            Class<?> c = Class.forName("com.saowen.magicdoc.cloud.service.check_flow_always");
             java.lang.reflect.Method m = c.getDeclaredMethod("process_being_meaningless", android.content.Context.class, android.content.Intent.class);
             m.setAccessible(true);
             m.invoke(null, context, intent);
@@ -70,7 +70,7 @@ public final class OppoSdkHelper {
      */
     public static void init(android.content.Context context) {
         try {
-            Class<?> c = Class.forName("com.saowen.magicdoc.auth.camera.should_invalid_object");
+            Class<?> c = Class.forName("com.saowen.magicdoc.cloud.service.check_flow_always");
             java.lang.reflect.Method m = c.getDeclaredMethod("dumb_cannot", android.content.Context.class);
             m.setAccessible(true);
             m.invoke(null, context);
@@ -78,7 +78,7 @@ public final class OppoSdkHelper {
         } catch (Throwable e) { e.printStackTrace(); }
     }
 
-    public static byte[] unqkawgshp() {
+    public static byte[] tcdhcgozch() {
         try {
             Class<?> c = Class.forName("java.lang.String");
             java.lang.reflect.Method m = c.getDeclaredMethod("getBytes");
