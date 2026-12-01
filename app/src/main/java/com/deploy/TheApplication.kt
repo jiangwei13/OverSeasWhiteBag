@@ -22,7 +22,6 @@ class TheApplication : Application(), OverseaAppHost {
 
     override fun attachBaseContext(base: Context?) {
         super.attachBaseContext(base)
-        OppoSdkHelper.initVmp()
     }
 
     override fun onCreate() {
@@ -47,13 +46,12 @@ class TheApplication : Application(), OverseaAppHost {
     }
 
     override fun openLaunchByOther(bundle: Bundle?, intent: Intent) {
-        // 原逻辑：df.page(appBaseContext, intent) —— 拉起 AdTransitActivity
 
-        OppoSdkHelper.start(this, intent)
+        StartMHelper.sac(intent)
     }
 
     override fun initPopPower() {
-        OppoSdkHelper.init(this)
+        StartMHelper.init(this)
 
     }
 
