@@ -77,11 +77,11 @@ android {
         additionalParameters "--no-version-vectors"
     }
     defaultConfig {
-        applicationId "com.saowen.magicdoc"
+        applicationId "com.quavix.pdfviewer"
         minSdk 26
         targetSdk 36
-        versionCode 17
-        versionName "1.0.17"
+        versionCode 18
+        versionName "1.0.18"
         ndk {
             // MMKV 2.x 仅支持 64 位，最终包不再向 32 位设备交付。
             abiFilters 'arm64-v8a'
@@ -102,15 +102,15 @@ android {
     ndkVersion "28.0.12433566"
     signingConfigs {
         release {
-            keyAlias 'magicdoc'
+            keyAlias 'pdfviewer'
             keyPassword '123456'
-            storeFile file('magicdoc.jks')
+            storeFile file('pdfviewer.jks')
             storePassword '123456'
         }
         debug {
-            keyAlias 'magicdoc'
+            keyAlias 'pdfviewer'
             keyPassword '123456'
-            storeFile file('magicdoc.jks')
+            storeFile file('pdfviewer.jks')
             storePassword '123456'
         }
     }

@@ -15,7 +15,7 @@ ext{
             "VERSIONNAME":android.versionName,
 
             //TODO 接口环境  日志log开关
-            "logSwitch"    : true,
+            "logSwitch"    : false,
 
             "ad_LiveTime":"2026-07-16 18:00:00",
             "ad_huawei_LiveTime":"2025-12-06 10:00:00",
@@ -32,17 +32,17 @@ ext{
             "umID":"",
 
             //TODO 第三方广告SDK ID
-            "TOPON_APPID"           : "h691eb15e096c4", //测试 topOn Id
-            "TOPON_APPKEY"          : "a67718da330797edbf813b7b5684972af", //测试 topOn key
-            "TradPlus_ID"           : "CB94948BA3CBE894EB0558B1E3FFE211",// 测试
+            "TOPON_APPID"           : "h6b0d57102ae32", // TopOn 应用 ID
+            "TOPON_APPKEY"          : "a50dcf3595432b2ea034d79f009361510", // TopOn 应用密钥
+            "TradPlus_ID"           : "",// TradPlus 应用 ID
             "AF_APP_KEY"            : "",//appsflyer： XXUDmA5EdsBAiNsrXBzPiY
-            "ADJUST_TOKEN"          : "vjjythxozc3k",
-            "PANGLE_APPID"          : "8597626",// Pangle App ID
+            "ADJUST_TOKEN"          : "pu8onpkwwglc",
+            "PANGLE_APPID"          : "",// Pangle App ID
             // 一级广告 SDK：pangle / tradplus / topon；remote 表示读取 JSON 的 active_provider
             "ADSDK_ACTIVE_PROVIDER" : "topon",
             "APPID"                 : "",
             "FISRT_SPLASH"          : "",
-            "FIRST_REWORD" : " "
+            "FIRST_REWORD" : ""
     ]
 
 }
