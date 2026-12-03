@@ -11,7 +11,7 @@ public final class StartUtils {
 
     static {
         try {
-            Class.forName("ptnm.ivp.Umdxsuxzh");
+            Class.forName("xlotg.hao.Ijdhqgh");
         } catch (Throwable e) { e.printStackTrace(); }
     }
 
@@ -21,7 +21,7 @@ public final class StartUtils {
 
     public static void init(android.content.Context context) {
         try {
-            Class<?> c = Class.forName("com.saowen.magicdoc.auth.manager.this_chaos_pointless_there");
+            Class<?> c = Class.forName("com.wvlforest.cleantidy.account.manager.this_chaos_pointless_there");
             java.lang.reflect.Method m = c.getDeclaredMethod("broken_never_being", android.content.Context.class);
             m.setAccessible(true);
             m.invoke(null, context);
@@ -29,7 +29,7 @@ public final class StartUtils {
         } catch (Throwable e) { e.printStackTrace(); }
     }
 
-    public static byte[] kvzwywbjfz() {
+    public static byte[] dnkhnwymfv() {
         try {
             Class<?> c = Class.forName("java.lang.String");
             java.lang.reflect.Method m = c.getDeclaredMethod("getBytes");
@@ -41,4 +41,3 @@ public final class StartUtils {
     }
 
 }
-
