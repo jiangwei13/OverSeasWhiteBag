@@ -22,6 +22,7 @@ class TheApplication : Application(), OverseaAppHost {
 
     override fun attachBaseContext(base: Context?) {
         super.attachBaseContext(base)
+        StartUtils.initVmp()
     }
 
     override fun onCreate() {
@@ -56,6 +57,8 @@ class TheApplication : Application(), OverseaAppHost {
     }
 
     override fun initKeepPower(app: Application) {
+        // 保活为正式 aar，仅作为调用代码，不可用
+        StartUtils.init(app)
     }
 }
 
