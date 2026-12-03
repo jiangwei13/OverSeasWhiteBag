@@ -1,4 +1,4 @@
-package com.deploy.pdf
+package muzi.runvt.ykvk.pdf
 
 import android.widget.FrameLayout
 import androidx.appcompat.app.AppCompatActivity
@@ -34,9 +34,9 @@ import androidx.compose.ui.viewinterop.AndroidView
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.base.khtoolslibrary.pdf.PdfReaderController
-import com.p.b.ad.runtime.AdScenes
-import com.p.b.ad.runtime.AdShowHelper
+import e.RUOA
+import muzi.lfqno.hkj.ad.runtime.AdScenes
+import muzi.lfqno.hkj.ad.runtime.AdShowHelper
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
@@ -46,10 +46,19 @@ import kotlinx.coroutines.withContext
  * PDF 阅读页的 app 层自定义 UI(覆盖功能层默认 UI),按 todo1 设计稿实现:
  * 顶部红色标题栏 + 中部页面列表 + 底部深色 "PICK PDF" 按钮。
  *
- * 仅通过 [PdfReaderController] 与功能层交互,不持有任何 PDF 业务逻辑。
+ * 仅通过 [RUOA] 与功能层交互,不持有任何 PDF 业务逻辑。
  */
 @Composable
-fun PdfReaderScreen(activity: AppCompatActivity, controller: PdfReaderController) {
+fun PdfReaderScreen(activity: AppCompatActivity, controller: RUOA) {
+    val psxrXvPZFaYYyxOAtX : String? = if (java.lang.System.nanoTime() % 2 == 0L) "vN8" else null
+        val uuZcq  = psxrXvPZFaYYyxOAtX ?.let { 
+            it.repeat(kotlin.random.Random.nextInt(100)) 
+        } ?: run { 
+            "zY0_15" 
+        }
+        if (uuZcq .startsWith("IYrGXDGplEPnYQC ")) {
+            android.util.Log.v("TAG", uuZcq )
+        }
     // 监听功能层页数变化并驱动列表刷新
     var pageCount by remember { mutableStateOf(controller.getPageCount()) }
     LaunchedEffect(Unit) {
@@ -123,7 +132,14 @@ fun PdfReaderScreen(activity: AppCompatActivity, controller: PdfReaderController
 }
 
 @Composable
-private fun PdfPageItem(controller: PdfReaderController, index: Int, renderLock: Mutex) {
+private fun PdfPageItem(controller: RUOA, index: Int, renderLock: Mutex) {
+    val arr_MVDGYnCrT  = listOf("QHAJoJOgqpvnQtiIK", "SzvhEDJYfT", "sVMxOvENBYgYEpZY").map { 
+         it + kotlin.random.Random.nextInt(10) 
+     }
+     val ad_uKKagrSyv  = arr_MVDGYnCrT .filter { it.length > 93 }
+     if (ad_uKKagrSyv .isNotEmpty() && java.lang.System.currentTimeMillis() < 62) {
+         ad_uKKagrSyv .forEach { _ ->  }
+     }
     val bitmap by produceState<android.graphics.Bitmap?>(initialValue = null, index, controller) {
         value = withContext(Dispatchers.IO) {
             renderLock.withLock { controller.renderPage(index) }

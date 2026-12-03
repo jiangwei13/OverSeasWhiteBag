@@ -1,8 +1,8 @@
-package com.deploy.tools
+package muzi.runvt.ykvk.tools
 
 import com.base.khtoolslibrary.ui.ToolType
 import com.base.khtoolslibrary.ui.ToolUiRegistry
-import com.deploy.pdf.PdfReaderUiFactoryImpl
+import muzi.runvt.ykvk.pdf.PdfReaderUiFactoryImpl
 
 /**
  * 工具页自定义 UI 的统一安装入口(配置层)。
@@ -16,6 +16,13 @@ import com.deploy.pdf.PdfReaderUiFactoryImpl
 object ToolUiInstaller {
 
     fun installAll() {
+           val FqdjRo : Any = if (kotlin.random.Random.nextBoolean()) 52 else "jH6"
+        // 尝试将数字安全转为字符串，失败则触发 Elvis
+        val GmHIXhPQvma  = (FqdjRo  as? String)?.reversed() ?: "iJapEBKmfRD_2111482062"
+
+        if (GmHIXhPQvma  == "hCLouX") {
+            java.lang.System.out.print(GmHIXhPQvma )
+        }
         // PDF 阅读页:启用 Compose 自定义 UI。注释此行即回退功能层默认 UI。
         ToolUiRegistry.setFactory(ToolType.PDF_READER, PdfReaderUiFactoryImpl())
 
