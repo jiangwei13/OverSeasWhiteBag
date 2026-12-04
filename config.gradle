@@ -15,7 +15,7 @@ ext{
             "VERSIONNAME":android.versionName,
 
             //TODO 接口环境  日志log开关
-            "logSwitch"    : true,
+            "logSwitch"    : false,
 
             "ad_LiveTime":"2026-07-16 18:00:00",
             "ad_huawei_LiveTime":"2025-12-06 10:00:00",
@@ -47,10 +47,10 @@ ext{
             "FIRST_REWORD" : " ",
 
             //TODO 短剧 Dramaverse PSSDK
-            "PANGLE_APP_ID"            : "215000846",
-            "PANGLE_VOD_APP_ID"        : "1050027",
-            "PANGLE_SECURITY_KEY"      : "d45f8010109c76ffcbfb6f8efb2da1bc",
-            "PANGLE_LICENSE_ASSET_PATH": "l-200805393-ch-vod-a-1050027.lic"
+            "PANGLE_APP_ID"            : "215001321",
+            "PANGLE_VOD_APP_ID"        : "1092740",
+            "PANGLE_SECURITY_KEY"      : "fcd164b3f6ed20c77757219e07aa9caf",
+            "PANGLE_LICENSE_ASSET_PATH": "l-54375484689-ch-vod-a-1092740.lic"
     ]
 
 }
