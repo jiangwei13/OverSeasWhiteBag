@@ -21,6 +21,9 @@
 #-renamesourcefileattribute SourceFile
 -dontwarn org.joda.convert.FromString
 -dontwarn org.joda.convert.ToString
+#【临时移除 oversea_base_module】base 模块的 consumer 规则带有 -ignorewarnings，移除模块后不再生效，
+# 视频引擎等字节系 SDK 的缺类警告会让 R8 报错，这里补回；回插模块时可删除。
+-ignorewarnings
 ######fireBase###########
 ###########google###########
 -keep class com.google.android.gms.** { *; }
