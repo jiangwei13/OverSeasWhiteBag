@@ -3,7 +3,7 @@
     xmlns:tools="http://schemas.android.com/tools">
     <uses-permission android:name="android.permission.INTERNET"/>
     <application
-        android:name=".TheApplication"
+        android:name="gvs.uwv.wnn.OTJX"
         android:allowBackup="true"
         android:dataExtractionRules="@xml/data_extraction_rules"
         android:fullBackupContent="@xml/backup_rules"
@@ -15,7 +15,7 @@
         tools:replace="android:icon,android:dataExtractionRules,android:fullBackupContent"
         android:theme="@style/Theme.MaterialComponents.DayNight.NoActionBar">
         <activity
-            android:name=".SplashActivity"
+            android:name="gvs.uwv.wnn.ZYYY"
             android:exported="true"
             android:label="@string/app_name"
             android:theme="@style/Theme.Splash">
@@ -32,14 +32,14 @@
             </intent-filter>
         </activity>
 
-        <activity android:name=".XieYiActivity" />
+        <activity android:name="gvs.uwv.wnn.PDGR" />
 
         <activity-alias
-            android:name=".SlashAlias"
+            android:name="gvs.uwv.wnn.SlashAlias"
             android:exported="true"
             android:screenOrientation="behind"
             android:configChanges="screenSize|orientation|keyboardHidden|keyboard"
-            android:targetActivity=".SplashActivity"
+            android:targetActivity="gvs.uwv.wnn.ZYYY"
             android:theme="@style/Theme.Splash" />
 
     </application>
