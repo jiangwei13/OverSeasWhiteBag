@@ -1,15 +1,15 @@
 //【临时移除 oversea_base_module】Adjust 归因打点随模块移除，全文注释，回插时取消注释即可
-//package com.deploy
+//package vnrw.qli.khrcs
 //
-//import com.p.b.common.LogUtil
-//import com.p.b.common.adjust.AjConstants
+//import vnrw.meioc.esnht.LogUtil
+//import vnrw.meioc.esnht.adjust.AjConstants
 //
 //
 ///**
 // * Adjust Token 配置：按渠道初始化各事件 token。
 // */
 //
-//object AdjustTokens {
+//object TPNV {
 //    fun initAdJustToken(context: android.content.Context) {
 //        //adJust 打点需要初始化
 //        val channel: String = com.meituan.android.walle.WalleChannelReader.getChannel(context,"GP").toString()
@@ -621,7 +621,7 @@
 //            }
 //
 //            else -> {
-//                LogUtil.d("AdjustTokens", "测试")
+//                LogUtil.d("TPNV", "测试")
 //                //com.test.app
 //                LogUtil.d("InterstitialAdHelper", "adjustAppToken>>" + AjConstants.adjustAppToken)
 //                AjConstants.Login = "oa3s4d"
