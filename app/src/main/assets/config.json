@@ -142,6 +142,9 @@
   "adsdk_init": {
     "active_provider": "topon"
   },
+  "drama": {
+    "switch_withdraw": true
+  },
   "config": {
     "ad_single_interval": 1,
     "ipu_arpu_ecpm": {
