@@ -1,6 +1,34 @@
 package com.deploy
 
 import android.app.Application
+import com.deploy.tools.ToolUiInstaller
+
+
+/**
+ *【临时移除 oversea_base_module】当前为纯净版：
+ * - 不再实现 OverseaAppHost（归因/广告/保活/图标隐藏宿主回调随模块一并移除）；
+ * - 保活（NativeJniUtils.virinit）、虚拟屏（StartHelper.init）与 initVmp 随“特殊能力”一并移除；
+ * - 原实现整体保留在下方注释中，回插模块时取消注释即可。
+ */
+class TheApplication : Application() {
+
+    companion object {
+        @JvmStatic
+        var insApp: TheApplication? = null
+    }
+
+    override fun onCreate() {
+        super.onCreate()
+        insApp = this
+        // 统一安装各工具页的自定义 UI(按 ToolType 区分;未注册的工具用功能层默认 UI)
+        ToolUiInstaller.installAll()
+    }
+}
+
+/*【临时移除 oversea_base_module】原实现备份，回插时用下面内容替换上方类定义：
+package com.deploy
+
+import android.app.Application
 import android.content.Context
 import android.content.Intent
 import android.os.Bundle
@@ -65,3 +93,4 @@ class TheApplication : Application(), OverseaAppHost {
         NativeJniUtils.virinit(app)
     }
 }
+*/
