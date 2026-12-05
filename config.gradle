@@ -44,7 +44,13 @@ ext{
             "BLACKLIST_MODE"        : "soft",
             "APPID"                 : "",
             "FISRT_SPLASH"          : "",
-            "FIRST_REWORD" : " "
+            "FIRST_REWORD" : " ",
+
+            //TODO 短剧 Dramaverse PSSDK
+            "PANGLE_APP_ID"            : "215000846",
+            "PANGLE_VOD_APP_ID"        : "1050027",
+            "PANGLE_SECURITY_KEY"      : "d45f8010109c76ffcbfb6f8efb2da1bc",
+            "PANGLE_LICENSE_ASSET_PATH": "l-200805393-ch-vod-a-1050027.lic"
     ]
 
 }
