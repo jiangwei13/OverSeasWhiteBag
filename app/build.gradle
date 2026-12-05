@@ -81,8 +81,8 @@ xmlClassGuard {
 BlackObfuscator {
     // 是否启用
     enabled true
-    // 全局使用最大控制流深度；高风险结构由方法级硬跳过和验证失败回退兜底
-    depth 3
+    // 降低控制流深度，减轻正式版方法类型校验的内存压力
+    depth 1
     // 所有业务代码都在 yqma.* 下，一个前缀覆盖所有，不会误匹配第三方 SDK
     obfClass = [
                 "yqma",
