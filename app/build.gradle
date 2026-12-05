@@ -77,8 +77,7 @@ android {
         additionalParameters "--no-version-vectors"
     }
     defaultConfig {
-        // 暂用 com.momo.reels 测试：PSSDK 点播 license 与 TopOn 后台仍绑定原包名，新包名 com.xinghan.drama 授权申请后再切换
-        applicationId "com.momo.reels"
+        applicationId "com.peakshorts.drama"
         minSdk 26
         targetSdk 36
         versionCode 1
