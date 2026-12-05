@@ -11,7 +11,7 @@ ext{
 
             //TODO 隐私协议
             "privacyUrl": "https://sites.google.com/view/ledramaprivacypolicy/home",
-            "userUrl"   : "https://sites.google.com/view/readerpdf/home/terms",
+            "userUrl"   : "https://sites.google.com/view/ledrama-terms-of-service/home",
             "VERSIONNAME":android.versionName,
 
             //TODO 接口环境  日志log开关
