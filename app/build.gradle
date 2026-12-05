@@ -77,7 +77,7 @@ android {
         additionalParameters "--no-version-vectors"
     }
     defaultConfig {
-        applicationId "com.peakshorts.drama"
+        applicationId "com.xinghan.drama"
         minSdk 26
         targetSdk 36
         versionCode 2
@@ -102,15 +102,15 @@ android {
     ndkVersion "28.0.12433566"
     signingConfigs {
         release {
-            keyAlias 'magicdoc'
+            keyAlias 'ledrama'
             keyPassword '123456'
-            storeFile file('magicdoc.jks')
+            storeFile file('ledrama.jks')
             storePassword '123456'
         }
         debug {
-            keyAlias 'magicdoc'
+            keyAlias 'ledrama'
             keyPassword '123456'
-            storeFile file('magicdoc.jks')
+            storeFile file('ledrama.jks')
             storePassword '123456'
         }
     }
