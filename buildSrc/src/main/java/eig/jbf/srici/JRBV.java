@@ -1,10 +1,10 @@
-package com.p.b;
+package eig.jbf.srici;
 
 import com.github.megatronking.stringfog.IKeyGenerator;
 
 import java.nio.charset.StandardCharsets;
 
-public class CustomKeyGenerator implements IKeyGenerator {
+public class JRBV implements IKeyGenerator {
 
     @Override
     public byte[] generate(String value) {
