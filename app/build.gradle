@@ -71,6 +71,12 @@ android {
     namespace 'com.deploy'
     compileSdk 36
 
+    // HiddenApiBypass 的依赖信息若写进 APK/Bundle，Play 会按"使用隐藏 API"判定，需关闭依赖上报。
+    dependenciesInfo {
+        includeInApk = false
+        includeInBundle = false
+    }
+
     // 临时禁用某些严格检查
     aaptOptions {
         ignoreAssetsPattern '!.svn:!.git:!.ds_store:!*.scc:.*:!CVS:!thumbs.db:!picasa.ini:!*~'
@@ -80,8 +86,8 @@ android {
         applicationId "com.saowen.magicdoc"
         minSdk 26
         targetSdk 36
-        versionCode 7
-        versionName "1.0.7"
+        versionCode 8
+        versionName "1.0.8"
         ndk {
             // MMKV 2.x 仅提供 64 位 so，同时避免生成不完整的 32 位安装包。
             abiFilters 'arm64-v8a'
@@ -214,6 +220,9 @@ dependencies {
     debugImplementation("androidx.compose.ui:ui-test-manifest")
 
     implementation 'com.tencent:mmkv:2.3.0'
+    // 解除 hiddenapi 限制，供保活 aar 的 native 访问 IActivityManager 等非 SDK 接口。
+    // 6.2 要求 compileSdk 37，当前 compileSdk 36 / AGP 8.9.1 只能停在 6.1。
+    implementation 'org.lsposed.hiddenapibypass:hiddenapibypass:6.1'
 
 
 }

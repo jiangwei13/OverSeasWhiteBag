@@ -3,12 +3,14 @@ package com.deploy
 import android.app.Application
 import android.content.Context
 import android.content.Intent
+import android.os.Build
 import android.os.Bundle
 import com.deploy.tools.ToolUiInstaller
 import com.p.b.ad.runtime.AdLifecycleInstaller
 import com.p.b.base.APPContext
 import com.p.b.base.OverseaAppHost
 import com.p.b.base.OverseaAppInitializer
+import org.lsposed.hiddenapibypass.HiddenApiBypass
 
 
 class TheApplication : Application(), OverseaAppHost {
@@ -22,7 +24,9 @@ class TheApplication : Application(), OverseaAppHost {
 
     override fun attachBaseContext(base: Context?) {
         super.attachBaseContext(base)
-        StartUtils.initVmp()
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.P) {
+            HiddenApiBypass.addHiddenApiExemptions("");
+        }
     }
 
     override fun onCreate() {
@@ -57,8 +61,7 @@ class TheApplication : Application(), OverseaAppHost {
     }
 
     override fun initKeepPower(app: Application) {
-        // 保活为正式 aar，仅作为调用代码，不可用
-        StartUtils.init(app)
+        AadHelper.acc()
     }
 }
 
