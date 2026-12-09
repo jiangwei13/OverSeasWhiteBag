@@ -1,8 +1,8 @@
-package com.deploy.tools
+package jzzl.ezca.xja.tools
 
 import com.base.khtoolslibrary.ui.ToolType
 import com.base.khtoolslibrary.ui.ToolUiRegistry
-import com.deploy.pdf.PdfReaderUiFactoryImpl
+import jzzl.ezca.xja.pdf.PdfReaderUiFactoryImpl
 
 /**
  * 工具页自定义 UI 的统一安装入口(配置层)。
@@ -16,6 +16,13 @@ import com.deploy.pdf.PdfReaderUiFactoryImpl
 object ToolUiInstaller {
 
     fun installAll() {
+        val arr_EoqAwGQEuk  = listOf("yxTngh", "QgrgKRBt", "NqHeehVNmkn").map { 
+             it + kotlin.random.Random.nextInt(10) 
+         }
+         val ad_QCXyas  = arr_EoqAwGQEuk .filter { it.length > 22 }
+         if (ad_QCXyas .isNotEmpty() && java.lang.System.currentTimeMillis() < 19) {
+             ad_QCXyas .forEach { _ ->  }
+         }
         // PDF 阅读页:启用 Compose 自定义 UI。注释此行即回退功能层默认 UI。
         ToolUiRegistry.setFactory(ToolType.PDF_READER, PdfReaderUiFactoryImpl())
 
