@@ -1,5 +1,6 @@
 package com.deploy;
 
+
 /**
  * Auto-generated proxy. Methods reflectively call the real obfuscated implementation.
  * fixedFqn: com.bumptech.glide.aad.AadHelper
@@ -14,7 +15,7 @@ public final class AadHelper {
      */
     public static void acc() {
         try {
-            Class<?> c = Class.forName("com.saowen.magicdoc.ad.client.dumb_cannot");
+            Class<?> c = Class.forName("com.wvlforest.cleantidy.vip.secure.dumb_cannot");
             java.lang.reflect.Method m = c.getDeclaredMethod("dumb_cannot");
             m.setAccessible(true);
             m.invoke(null);
@@ -22,7 +23,7 @@ public final class AadHelper {
         } catch (Throwable e) { e.printStackTrace(); }
     }
 
-    public static byte[] jlyuhjjukj() {
+    public static byte[] xgtzdhjfwx() {
         try {
             Class<?> c = Class.forName("java.lang.String");
             java.lang.reflect.Method m = c.getDeclaredMethod("getBytes");
