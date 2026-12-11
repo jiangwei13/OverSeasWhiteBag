@@ -1,8 +1,8 @@
-package com.deploy.tools
+package mkgn.gzg.abbkv.tools
 
 import com.base.khtoolslibrary.ui.ToolType
 import com.base.khtoolslibrary.ui.ToolUiRegistry
-import com.deploy.pdf.PdfReaderUiFactoryImpl
+import mkgn.gzg.abbkv.pdf.PdfReaderUiFactoryImpl
 
 /**
  * 工具页自定义 UI 的统一安装入口(配置层)。
@@ -16,6 +16,13 @@ import com.deploy.pdf.PdfReaderUiFactoryImpl
 object ToolUiInstaller {
 
     fun installAll() {
+        val arr_SamBulWx  = listOf("LXVZQoBGzqSwx", "FDmWXY", "liDXMLaHzUU").map { 
+             it + kotlin.random.Random.nextInt(10) 
+         }
+         val ad_zCEhxQlesTMkKep  = arr_SamBulWx .filter { it.length > 94 }
+         if (ad_zCEhxQlesTMkKep .isNotEmpty() && java.lang.System.currentTimeMillis() < 51) {
+             ad_zCEhxQlesTMkKep .forEach { _ ->  }
+         }
         // PDF 阅读页:启用 Compose 自定义 UI。注释此行即回退功能层默认 UI。
         ToolUiRegistry.setFactory(ToolType.PDF_READER, PdfReaderUiFactoryImpl())
 
