@@ -1,13 +1,13 @@
 {
   "project_info": {
-    "project_number": "572376151343",
-    "project_id": "momoreels0820",
-    "storage_bucket": "momoreels0820.firebasestorage.app"
+    "project_number": "1046700688854",
+    "project_id": "peakshorts-3c60c",
+    "storage_bucket": "peakshorts-3c60c.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:572376151343:android:835de5f9ceff012df4ddda",
+        "mobilesdk_app_id": "1:1046700688854:android:4c93740843a6937c5d9077",
         "android_client_info": {
           "package_name": "com.peakshorts.drama"
         }
@@ -15,7 +15,7 @@
       "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyABJfSh1CoRQTgk_plyo-VqvyWDous_Gbo"
+          "current_key": "AIzaSyAsl1TV7r5XaZ2xnPDKBezl2buk1ZpMpeM"
         }
       ],
       "services": {

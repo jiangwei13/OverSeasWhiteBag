@@ -1,7 +1,7 @@
 {
   "ad_key": [
     {
-      "enable": false,
+      "enable": true,
       "scene_key": "in_splash",
       "ad_list_beans": [
         {
@@ -19,7 +19,7 @@
       ]
     },
     {
-      "enable": false,
+      "enable": true,
       "scene_key": "in_tab",
       "ad_list_beans": [
         {
@@ -37,7 +37,7 @@
       ]
     },
     {
-      "enable": false,
+      "enable": true,
       "scene_key": "in_page",
       "ad_list_beans": [
         {
@@ -55,7 +55,7 @@
       ]
     },
     {
-      "enable": false,
+      "enable": true,
       "scene_key": "in_function",
       "ad_list_beans": [
         {
@@ -85,7 +85,7 @@
       ]
     },
     {
-      "enable": false,
+      "enable": true,
       "scene_key": "in_back",
       "ad_list_beans": [
         {
