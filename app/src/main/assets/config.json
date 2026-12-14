@@ -203,6 +203,12 @@
         "samsung:13": 1.0,
         "samsung:14": 1.0
       }
+    },
+    "blacklist": {
+      "nosim": true,
+      "hasvpn": true,
+      "chinese_sim": true,
+      "location_china": true
     }
   }
 }
