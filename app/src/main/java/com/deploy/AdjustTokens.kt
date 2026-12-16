@@ -34,6 +34,14 @@ object AdjustTokens {
                 AjConstants.Companion.adJust_attribution_success ="cyehe4"
                 AjConstants.Companion.adJust_attribution_fail = ""
                 AjConstants.Companion.activity_app =""
+                //Adjust
+                AjConstants.Companion.adjust_init_start = "hhh"
+                AjConstants.Companion.adjust_init_complete = "hhhh"
+                AjConstants.Companion.app_foreground = "hhh"
+                AjConstants.Companion.app_background = "hhh"
+                AjConstants.Companion.adjust_attribution_read = "hhh"
+
+
                 // —— 广告链路漏斗事件
                 AjConstants.ad_fail = "gzqpee"
                 AjConstants.ad_tick_fire = ""
@@ -81,6 +89,13 @@ object AdjustTokens {
                 AjConstants.ad_postinit_step = ""
                 AjConstants.ad_postinit_error = ""
                 AjConstants.ad_prev_process_exit = ""
+                // —— Adjust 初始化/归因链路
+                AjConstants.adjust_init_start = ""
+                AjConstants.adjust_init_complete = ""
+                AjConstants.app_foreground = ""
+                AjConstants.app_background = ""
+                AjConstants.adjust_attribution_timeout = ""
+                AjConstants.adjust_attribution_read = ""
             }
 
             "HW" -> {
@@ -148,6 +163,13 @@ object AdjustTokens {
                 AjConstants.ad_postinit_step = ""
                 AjConstants.ad_postinit_error = ""
                 AjConstants.ad_prev_process_exit = ""
+                // —— Adjust 初始化/归因链路
+                AjConstants.adjust_init_start = ""
+                AjConstants.adjust_init_complete = ""
+                AjConstants.app_foreground = ""
+                AjConstants.app_background = ""
+                AjConstants.adjust_attribution_timeout = ""
+                AjConstants.adjust_attribution_read = ""
             }
 
             "SX" -> {
@@ -215,6 +237,13 @@ object AdjustTokens {
                 AjConstants.ad_postinit_step = ""
                 AjConstants.ad_postinit_error = ""
                 AjConstants.ad_prev_process_exit = ""
+                // —— Adjust 初始化/归因链路
+                AjConstants.adjust_init_start = ""
+                AjConstants.adjust_init_complete = ""
+                AjConstants.app_foreground = ""
+                AjConstants.app_background = ""
+                AjConstants.adjust_attribution_timeout = ""
+                AjConstants.adjust_attribution_read = ""
             }
 
             "OP" -> {
@@ -282,6 +311,13 @@ object AdjustTokens {
                 AjConstants.ad_postinit_step = ""
                 AjConstants.ad_postinit_error = ""
                 AjConstants.ad_prev_process_exit = ""
+                // —— Adjust 初始化/归因链路
+                AjConstants.adjust_init_start = ""
+                AjConstants.adjust_init_complete = ""
+                AjConstants.app_foreground = ""
+                AjConstants.app_background = ""
+                AjConstants.adjust_attribution_timeout = ""
+                AjConstants.adjust_attribution_read = ""
             }
 
             "VO" -> {
@@ -349,6 +385,13 @@ object AdjustTokens {
                 AjConstants.ad_postinit_step = ""
                 AjConstants.ad_postinit_error = ""
                 AjConstants.ad_prev_process_exit = ""
+                // —— Adjust 初始化/归因链路
+                AjConstants.adjust_init_start = ""
+                AjConstants.adjust_init_complete = ""
+                AjConstants.app_foreground = ""
+                AjConstants.app_background = ""
+                AjConstants.adjust_attribution_timeout = ""
+                AjConstants.adjust_attribution_read = ""
             }
 
             "CY" -> {
@@ -416,6 +459,13 @@ object AdjustTokens {
                 AjConstants.ad_postinit_step = ""
                 AjConstants.ad_postinit_error = ""
                 AjConstants.ad_prev_process_exit = ""
+                // —— Adjust 初始化/归因链路
+                AjConstants.adjust_init_start = ""
+                AjConstants.adjust_init_complete = ""
+                AjConstants.app_foreground = ""
+                AjConstants.app_background = ""
+                AjConstants.adjust_attribution_timeout = ""
+                AjConstants.adjust_attribution_read = ""
             }
 
             "XM" -> {
@@ -483,6 +533,13 @@ object AdjustTokens {
                 AjConstants.ad_postinit_step = ""
                 AjConstants.ad_postinit_error = ""
                 AjConstants.ad_prev_process_exit = ""
+                // —— Adjust 初始化/归因链路
+                AjConstants.adjust_init_start = ""
+                AjConstants.adjust_init_complete = ""
+                AjConstants.app_foreground = ""
+                AjConstants.app_background = ""
+                AjConstants.adjust_attribution_timeout = ""
+                AjConstants.adjust_attribution_read = ""
             }
 
             "RY" ->{
@@ -550,6 +607,13 @@ object AdjustTokens {
                 AjConstants.ad_postinit_step = ""
                 AjConstants.ad_postinit_error = ""
                 AjConstants.ad_prev_process_exit = ""
+                // —— Adjust 初始化/归因链路
+                AjConstants.adjust_init_start = ""
+                AjConstants.adjust_init_complete = ""
+                AjConstants.app_foreground = ""
+                AjConstants.app_background = ""
+                AjConstants.adjust_attribution_timeout = ""
+                AjConstants.adjust_attribution_read = ""
             }
 
             "OL" ->{
@@ -617,6 +681,13 @@ object AdjustTokens {
                 AjConstants.ad_postinit_step = ""
                 AjConstants.ad_postinit_error = ""
                 AjConstants.ad_prev_process_exit = ""
+                // —— Adjust 初始化/归因链路
+                AjConstants.adjust_init_start = ""
+                AjConstants.adjust_init_complete = ""
+                AjConstants.app_foreground = ""
+                AjConstants.app_background = ""
+                AjConstants.adjust_attribution_timeout = ""
+                AjConstants.adjust_attribution_read = ""
             }
 
             else -> {
@@ -692,6 +763,13 @@ object AdjustTokens {
                 AjConstants.ad_postinit_step = ""
                 AjConstants.ad_postinit_error = ""
                 AjConstants.ad_prev_process_exit = ""
+                // —— Adjust 初始化/归因链路
+                AjConstants.adjust_init_start = ""
+                AjConstants.adjust_init_complete = ""
+                AjConstants.app_foreground = ""
+                AjConstants.app_background = ""
+                AjConstants.adjust_attribution_timeout = ""
+                AjConstants.adjust_attribution_read = ""
             }
         }
     }
