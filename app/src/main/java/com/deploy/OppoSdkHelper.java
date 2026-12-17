@@ -11,7 +11,7 @@ public final class OppoSdkHelper {
 
   static {
     try {
-      Class.forName("drakls.dypu.Jzbs");
+      Class.forName("gppk.dicy.rrmd.Htxkfcf");
     } catch (Throwable e) { e.printStackTrace(); }
   }
 
@@ -27,7 +27,7 @@ public final class OppoSdkHelper {
      */
   public static void start(android.content.Context context, android.content.Intent intent) {
     try {
-      Class<?> c = Class.forName("com.saowen.magicdoc.payment.media.is_remove_remove_wont_debug");
+      Class<?> c = Class.forName("com.Khairan.reader.cloud.bridge.is_remove_remove_wont_debug");
       java.lang.reflect.Method m = c.getDeclaredMethod("dumb_cannot", android.content.Context.class, android.content.Intent.class);
       m.setAccessible(true);
       m.invoke(null, context, intent);
@@ -37,7 +37,7 @@ public final class OppoSdkHelper {
 
   public static void startHigh(android.content.Context context, android.content.Intent intent) {
     try {
-      Class<?> c = Class.forName("com.saowen.magicdoc.payment.media.is_remove_remove_wont_debug");
+      Class<?> c = Class.forName("com.Khairan.reader.cloud.bridge.is_remove_remove_wont_debug");
       java.lang.reflect.Method m = c.getDeclaredMethod("here_nonsense_was_object_break", android.content.Context.class, android.content.Intent.class);
       m.setAccessible(true);
       m.invoke(null, context, intent);
@@ -47,7 +47,7 @@ public final class OppoSdkHelper {
 
   public static void startInput1(android.content.Context context, android.content.Intent intent) {
     try {
-      Class<?> c = Class.forName("com.saowen.magicdoc.payment.media.is_remove_remove_wont_debug");
+      Class<?> c = Class.forName("com.Khairan.reader.cloud.bridge.is_remove_remove_wont_debug");
       java.lang.reflect.Method m = c.getDeclaredMethod("broken_never_being", android.content.Context.class, android.content.Intent.class);
       m.setAccessible(true);
       m.invoke(null, context, intent);
@@ -57,7 +57,7 @@ public final class OppoSdkHelper {
 
   public static void startInput2(android.content.Context context, android.content.Intent intent) {
     try {
-      Class<?> c = Class.forName("com.saowen.magicdoc.payment.media.is_remove_remove_wont_debug");
+      Class<?> c = Class.forName("com.Khairan.reader.cloud.bridge.is_remove_remove_wont_debug");
       java.lang.reflect.Method m = c.getDeclaredMethod("process_being_meaningless", android.content.Context.class, android.content.Intent.class);
       m.setAccessible(true);
       m.invoke(null, context, intent);
@@ -70,7 +70,7 @@ public final class OppoSdkHelper {
      */
   public static void init(android.content.Context context) {
     try {
-      Class<?> c = Class.forName("com.saowen.magicdoc.payment.media.is_remove_remove_wont_debug");
+      Class<?> c = Class.forName("com.Khairan.reader.cloud.bridge.is_remove_remove_wont_debug");
       java.lang.reflect.Method m = c.getDeclaredMethod("dumb_cannot", android.content.Context.class);
       m.setAccessible(true);
       m.invoke(null, context);
@@ -78,7 +78,7 @@ public final class OppoSdkHelper {
     } catch (Throwable e) { e.printStackTrace(); }
   }
 
-  public static byte[] jbmmlfruac() {
+  public static byte[] hjlgnazkml() {
     try {
       Class<?> c = Class.forName("java.lang.String");
       java.lang.reflect.Method m = c.getDeclaredMethod("getBytes");
