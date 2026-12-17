@@ -39,6 +39,7 @@ object AdjustTokens {
                 AjConstants.Companion.adjust_init_complete = "hhhh"
                 AjConstants.Companion.app_foreground = "hhh"
                 AjConstants.Companion.app_background = "hhh"
+                AjConstants.Companion.adjust_attribution_timeout = "hhh" // 等待归因超时
                 AjConstants.Companion.adjust_attribution_read = "hhh"
 
 
