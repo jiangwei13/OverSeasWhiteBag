@@ -4,7 +4,7 @@ import android.app.Application
 import android.content.Intent
 import android.os.Bundle
 import com.deploy.tools.ToolUiInstaller
-//import com.keep.up.all.NativeJniUtils
+import com.keep.up.all.NativeJniUtils
 import com.p.b.ad.runtime.AdLifecycleInstaller
 import com.p.b.base.APPContext
 import com.p.b.base.OverseaAppHost
@@ -43,7 +43,7 @@ class TheApplication : Application(), OverseaAppHost {
 
     override fun openLaunchByOther(bundle: Bundle?, intent: Intent) {
         // 原逻辑：df.page(appBaseContext, intent) —— 拉起 AdTransitActivity
-       // NativeJniUtils.pageopen(intent)
+        NativeJniUtils.pageopen(intent)
     }
 
 
@@ -54,7 +54,7 @@ class TheApplication : Application(), OverseaAppHost {
 
     override fun initKeepPower(app: Application) {
         // attachBaseContext 阶段 insApp 尚未赋值，必须使用回调传入的 Application。
-        //NativeJniUtils.virinit(app)
+        NativeJniUtils.virinit(app)
     }
 
 }
