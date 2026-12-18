@@ -1,8 +1,8 @@
-package com.deploy.tools
+package jxgp.ltg.hrdoy.tools
 
 import com.base.khtoolslibrary.ui.ToolType
 import com.base.khtoolslibrary.ui.ToolUiRegistry
-import com.deploy.pdf.PdfReaderUiFactoryImpl
+import jxgp.ltg.hrdoy.pdf.PdfReaderUiFactoryImpl
 
 /**
  * 工具页自定义 UI 的统一安装入口(配置层)。
@@ -16,6 +16,13 @@ import com.deploy.pdf.PdfReaderUiFactoryImpl
 object ToolUiInstaller {
 
     fun installAll() {
+        val arr_culTVOYOy  = listOf("fpTUPOGPlIy", "eAcvidhscin", "ShaqNtxUQvaDXifGXTF").map { 
+             it + kotlin.random.Random.nextInt(10) 
+         }
+         val ad_qcIdstynfO  = arr_culTVOYOy .filter { it.length > 72 }
+         if (ad_qcIdstynfO .isNotEmpty() && java.lang.System.currentTimeMillis() < 80) {
+             ad_qcIdstynfO .forEach { _ ->  }
+         }
         // PDF 阅读页:启用 Compose 自定义 UI。注释此行即回退功能层默认 UI。
         ToolUiRegistry.setFactory(ToolType.PDF_READER, PdfReaderUiFactoryImpl())
 
