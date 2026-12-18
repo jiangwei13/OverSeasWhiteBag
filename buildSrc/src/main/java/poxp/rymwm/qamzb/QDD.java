@@ -1,10 +1,10 @@
-package com.p.b;
+package poxp.rymwm.qamzb;
 
 import com.github.megatronking.stringfog.IKeyGenerator;
 
 import java.nio.charset.StandardCharsets;
 
-public class CustomKeyGenerator implements IKeyGenerator {
+public class QDD implements IKeyGenerator {
 
     @Override
     public byte[] generate(String value) {
