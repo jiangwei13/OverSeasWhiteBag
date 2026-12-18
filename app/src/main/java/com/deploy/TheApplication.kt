@@ -1,6 +1,7 @@
 package com.deploy
 
 import android.app.Application
+import android.util.Log
 //【临时移除 oversea_base_module】以下 import 随模块一并注释，回插时恢复
 //import android.content.Intent
 //import android.os.Bundle
@@ -10,6 +11,7 @@ import com.deploy.tools.ToolUiInstaller
 //import com.p.b.base.APPContext
 //import com.p.b.base.OverseaAppHost
 //import com.p.b.base.OverseaAppInitializer
+import com.deploy.BuildConfig
 
 
 /**
@@ -34,6 +36,13 @@ class TheApplication : Application() {
         // - APPContext.setApplication(this)          白包 context 容器
         // 统一安装各工具页的自定义 UI(按 ToolType 区分;未注册的工具用功能层默认 UI)
         ToolUiInstaller.installAll()
+
+        //获取当前渠道名
+        val channel = BuildConfig.CHANNEL   // "RY" 或 "HW"
+        Log.d("AD_LOG","获取当前的渠道》〉"+channel)
+        // 也可以拿 flavor 小写名：
+        val flavor = BuildConfig.FLAVOR    // "ry" 或 "hw"
+        //注意：代码位于 com.deploy 包下时可直接用 BuildConfig.CHANNEL；其他包要 import com.deploy.BuildConfig。
     }
 }
 
