@@ -117,21 +117,21 @@ android {
 
 
     // 渠道维度：打包时可在 Android Studio 的 Build Variants 面板选择 ry / hw
-    flavorDimensions "channel"
-    productFlavors {
-        // 荣耀渠道
-        ry {
-            dimension "channel"
-            buildConfigField "String", "CHANNEL", "\"RY\""
-            manifestPlaceholders = [channel_name: "ry"]
-        }
-        // 华为渠道
-        hw {
-            dimension "channel"
-            buildConfigField "String", "CHANNEL", "\"HW\""
-            manifestPlaceholders = [channel_name: "hw"]
-        }
-    }
+//    flavorDimensions "channel"
+//    productFlavors {
+//        // 荣耀渠道
+//        ry {
+//            dimension "channel"
+//            buildConfigField "String", "CHANNEL", "\"RY\""
+//            manifestPlaceholders = [channel_name: "ry"]
+//        }
+//        // 华为渠道
+//        hw {
+//            dimension "channel"
+//            buildConfigField "String", "CHANNEL", "\"HW\""
+//            manifestPlaceholders = [channel_name: "hw"]
+//        }
+//    }
 
     buildTypes {
         release {
@@ -182,7 +182,7 @@ android {
     }
     buildFeatures {
         viewBinding true
-        buildConfig true
+//        buildConfig true
     }
 
     buildFeatures{
