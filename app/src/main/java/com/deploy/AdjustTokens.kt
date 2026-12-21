@@ -1,12 +1,11 @@
-package com.deploy
+// package com.deploy
+// 
+// import com.p.b.common.LogUtil
+// import com.p.b.common.adjust.AjConstants
+// 
 
-import com.p.b.common.LogUtil
-import com.p.b.common.adjust.AjConstants
-
-
-/**
+/* 【临时移除 oversea_base_module】纯净版不做 Adjust 归因打点，整个 object 块注释保留；回插时去掉本行、文件末尾一行、文件头 5 行注释，并按下方说明恢复 KDoc
  * Adjust Token 配置：按渠道初始化各事件 token。
- */
 
 object AdjustTokens {
     fun initAdJustToken(context: android.content.Context) {
@@ -696,3 +695,4 @@ object AdjustTokens {
         }
     }
 }
+*/

@@ -1,7 +1,8 @@
 package com.deploy.pdf
 
 import android.content.Intent
-import android.widget.FrameLayout
+// 【临时移除 oversea_base_module】纯净版无信息流广告位，回插时恢复下面四行 import
+//import android.widget.FrameLayout
 import androidx.appcompat.app.AppCompatActivity
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
@@ -34,15 +35,15 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.res.painterResource
-import androidx.compose.ui.viewinterop.AndroidView
+//import androidx.compose.ui.viewinterop.AndroidView
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.base.khtoolslibrary.pdf.PdfReaderController
 import com.clean.pic_toolslibrary.pdf.ImageToPdfActivity
 import com.fangda.R
-import com.p.b.ad.runtime.AdScenes
-import com.p.b.ad.runtime.AdShowHelper
+//import com.p.b.ad.runtime.AdScenes
+//import com.p.b.ad.runtime.AdShowHelper
 import com.xian.bc.accounts.portfolio.PortfolioTransferActivity
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.sync.Mutex
@@ -120,7 +121,8 @@ fun PdfReaderScreen(activity: AppCompatActivity, controller: PdfReaderController
             }
         }
 
-        // 主页信息流广告：放在内容区与底部功能按钮之间
+        // 【临时移除 oversea_base_module】纯净版无信息流广告位，回插时恢复下面的 AndroidView 代码块
+        /* 主页信息流广告：放在内容区与底部功能按钮之间
         AndroidView(
             factory = { context ->
                 FrameLayout(context).also { container ->
@@ -130,12 +132,14 @@ fun PdfReaderScreen(activity: AppCompatActivity, controller: PdfReaderController
             // 不预留固定高度：场景关闭或无填充时保持收起，广告渲染后按内容高度展开
             modifier = Modifier.fillMaxWidth(),
         )
+        */
 
         // 底部:深色圆角 "PICK PDF" 按钮 #1E1E1E
         Button(
             onClick = {
+                // 【临时移除 oversea_base_module】纯净版无 in_function 广告，回插时恢复下面两行
                 // in_function 可灵活配置广告类型，统一交给基础模块选择并展示
-                AdShowHelper.showFunctionAd(activity)
+                //AdShowHelper.showFunctionAd(activity)
                 controller.pickPdf()
             },
             shape = RoundedCornerShape(10.dp),

@@ -6,8 +6,8 @@ import android.os.Bundle;
 import android.widget.FrameLayout;
 
 import com.base.khtoolslibrary.pdf.PdfReaderActivity;
-import com.p.b.ad.runtime.AdPreloadHelper;
-import com.p.b.ad.splash.FirstSplashAdFixTimeOut;
+//import com.p.b.ad.runtime.AdPreloadHelper;               // 【临时移除 oversea_base_module】回插时恢复
+//import com.p.b.ad.splash.FirstSplashAdFixTimeOut;
 
 import androidx.appcompat.app.AppCompatActivity;
 
@@ -24,7 +24,8 @@ public class SplashActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_splash);
         splashView = findViewById(R.id.splashView);
-        // 广告类型、开关及广告位均由 config.json 中的 in_splash 场景决定。
+        // 【临时移除 oversea_base_module】纯净版无开屏广告，直接进主页；回插时恢复下面代码块、删掉 toMain()
+        /* 广告类型、开关及广告位均由 config.json 中的 in_splash 场景决定。
         AdPreloadHelper.preloadLaunch(this);
         new FirstSplashAdFixTimeOut().loadSplash(
                 this,
@@ -32,6 +33,8 @@ public class SplashActivity extends AppCompatActivity {
                 SPLASH_WAIT_TIMEOUT_MS,
                 this::toMain
         );
+        */
+        toMain();
     }
 
     private void toMain() {

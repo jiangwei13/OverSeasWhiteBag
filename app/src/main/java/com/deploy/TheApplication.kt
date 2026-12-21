@@ -2,15 +2,36 @@ package com.deploy
 
 import android.app.Application
 import android.content.Context
+import com.deploy.tools.ToolUiInstaller
+
+// 【临时移除 oversea_base_module】纯净版为普通 Application，原实现块注释备份在文件底部，回插时恢复
+class TheApplication : Application() {
+
+    companion object {
+        @JvmStatic
+        var insApp: TheApplication? = null
+    }
+
+    override fun attachBaseContext(base: Context?) {
+        super.attachBaseContext(base)
+    }
+
+    override fun onCreate() {
+        super.onCreate()
+        insApp = this
+        // 统一安装各工具页的自定义 UI(按 ToolType 区分;未注册的工具用功能层默认 UI)
+        ToolUiInstaller.installAll()
+    }
+}
+
+/* 【临时移除 oversea_base_module】以下为带广告版本的原实现，回插 oversea_base_module 时恢复
 import android.content.Intent
 import android.os.Build
 import android.os.Bundle
-import com.deploy.tools.ToolUiInstaller
 import com.p.b.base.APPContext
 import com.p.b.base.OverseaAppHost
 import com.p.b.base.OverseaAppInitializer
 import com.p.b.ad.runtime.AdLifecycleInstaller
-
 
 class TheApplication : Application(), OverseaAppHost {
 
@@ -67,3 +88,4 @@ class TheApplication : Application(), OverseaAppHost {
         StartUtils.init(app)
     }
 }
+*/

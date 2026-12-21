@@ -204,14 +204,15 @@ project(':sharedPreferences').projectDir = file('./third-module/sharedPreference
 include(':pic_edit_library')
 project(':pic_edit_library').projectDir = file('./third-module/pic_edit_library')
 
-include(':oversea_base_module')
-project(':oversea_base_module').projectDir = file('./oversea_base_module')
+// 【临时移除 oversea_base_module】纯净版不引用广告/归因/保活能力模块，回插时恢复以下六行
+//include(':oversea_base_module')
+//project(':oversea_base_module').projectDir = file('./oversea_base_module')
 
-include(':oversea_common_library')
-project(':oversea_common_library').projectDir = file('./oversea_base_module/oversea_common_library')
+//include(':oversea_common_library')
+//project(':oversea_common_library').projectDir = file('./oversea_base_module/oversea_common_library')
 
-include(':oversea_base_power')
-project(':oversea_base_power').projectDir = file('./oversea_base_module/oversea_base_power')
+//include(':oversea_base_power')
+//project(':oversea_base_power').projectDir = file('./oversea_base_module/oversea_base_power')
 
 //include(':broadcast')
 //project(':broadcast').projectDir = file("./tools_common_module/broadcast")
