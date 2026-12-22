@@ -5,7 +5,7 @@ import android.content.Intent;
 import android.os.Bundle;
 import android.widget.FrameLayout;
 
-import com.base.khtoolslibrary.pdf.PdfReaderActivity;
+import com.fangda.pdf.PdfReaderActivity;
 //import com.p.b.ad.runtime.AdPreloadHelper;               // 【临时移除 oversea_base_module】回插时恢复
 //import com.p.b.ad.splash.FirstSplashAdFixTimeOut;
 
