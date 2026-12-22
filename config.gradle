@@ -1,7 +1,7 @@
 ext{
     android = [
-            versionCode      : 4,
-            versionName      : "1.0.4"
+            versionCode      : 1,
+            versionName      : "1.0.1"
     ]
     dependencies = [
 
@@ -10,8 +10,8 @@ ext{
     appConfig = [
 
             //TODO 隐私协议
-            "privacyUrl": "https://sites.google.com/view/readerpdf/home/privacy",
-            "userUrl"   : "https://sites.google.com/view/readerpdf/home/terms",
+            "privacyUrl": "http://austaservice.top/privacy-policy.html",
+            "userUrl"   : "http://austaservice.top/terms.html",
             "VERSIONNAME":android.versionName,
 
             //TODO 接口环境  日志log开关
@@ -32,12 +32,12 @@ ext{
             "umID":"",
 
             //TODO 第三方广告SDK ID
-            "TOPON_APPID"           : "h691eb15e096c4", //测试 topOn Id
-            "TOPON_APPKEY"          : "a67718da330797edbf813b7b5684972af", //测试 topOn key
-            "TradPlus_ID"           : "CB94948BA3CBE894EB0558B1E3FFE211",// 测试
+            "TOPON_APPID"           : "", //测试 topOn Id
+            "TOPON_APPKEY"          : "", //测试 topOn key
+            "TradPlus_ID"           : "",// 测试
             "AF_APP_KEY"            : "",//appsflyer： XXUDmA5EdsBAiNsrXBzPiY
-            "ADJUST_TOKEN"          : "vjjythxozc3k",
-            "PANGLE_APPID"          : "8597626",// Pangle App ID
+            "ADJUST_TOKEN"          : "",
+            "PANGLE_APPID"          : "",// Pangle App ID
             // 一级广告 SDK：pangle / tradplus / topon；remote 表示读取 JSON 的 active_provider
             "ADSDK_ACTIVE_PROVIDER" : "topon",
             "APPID"                 : "",
