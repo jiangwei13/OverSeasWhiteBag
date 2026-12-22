@@ -1,7 +1,7 @@
 {
   "ad_key": [
     {
-      "enable": false,
+      "enable": true,
       "scene_key": "in_splash",
       "ad_list_beans": [
         {
@@ -9,17 +9,17 @@
           "type": "in_splash",
           "gm_id": "",
           "enable": true,
-          "placement_id": "n6a8297ddb1933",
+          "placement_id": "17AD84C8DDF5B16DA1E5E26F69E22A12",
           "placement_ids": {
             "tradplus": "17AD84C8DDF5B16DA1E5E26F69E22A12",
-            "pangle": "890178311",
-            "topon": "n6a8297ddb1933"
+            "pangle": "",
+            "topon": "n6b1cbd6fa9c13"
           }
         }
       ]
     },
     {
-      "enable": false,
+      "enable": true,
       "scene_key": "in_tab",
       "ad_list_beans": [
         {
@@ -27,17 +27,17 @@
           "type": "in_inter",
           "gm_id": "",
           "enable": true,
-          "placement_id": "n6a82946eb8a8a",
+          "placement_id": "081EC63EBF09EE6E67E9A269D74AE312",
           "placement_ids": {
             "tradplus": "081EC63EBF09EE6E67E9A269D74AE312",
-            "pangle": "983546256",
-            "topon": "n6a82946eb8a8a"
+            "pangle": "",
+            "topon": "n691eb9491beef"
           }
         }
       ]
     },
     {
-      "enable": false,
+      "enable": true,
       "scene_key": "in_page",
       "ad_list_beans": [
         {
@@ -45,17 +45,17 @@
           "type": "in_native",
           "gm_id": "",
           "enable": true,
-          "placement_id": "n6a8297cfdacaf",
+          "placement_id": "8A7C50FABDF598C4BBCEB8E72614FE12",
           "placement_ids": {
             "tradplus": "8A7C50FABDF598C4BBCEB8E72614FE12",
-            "pangle": "983546258",
-            "topon": "n6a8297cfdacaf"
+            "pangle": "",
+            "topon": "n6b07a528932ce"
           }
         }
       ]
     },
     {
-      "enable": false,
+      "enable": true,
       "scene_key": "in_function",
       "ad_list_beans": [
         {
@@ -63,11 +63,11 @@
           "type": "in_reword_video",
           "gm_id": "",
           "enable": true,
-          "placement_id": "n6a8289569399a",
+          "placement_id": "DCC9190A5ED26CF3D3732635F6708D12",
           "placement_ids": {
             "tradplus": "DCC9190A5ED26CF3D3732635F6708D12",
-            "pangle": "983546249",
-            "topon": "n6a8289569399a"
+            "pangle": "",
+            "topon": "n6b1cbc402c2cc"
           }
         },
         {
@@ -75,17 +75,17 @@
           "type": "in_inter",
           "gm_id": "",
           "enable": false,
-          "placement_id": "n6a82946eb8a8a",
+          "placement_id": "2103AC9966218048719813E32F012412",
           "placement_ids": {
-            "tradplus": "081EC63EBF09EE6E67E9A269D74AE312",
-            "pangle": "983546256",
-            "topon": "n6a82946eb8a8a"
+            "tradplus": "2103AC9966218048719813E32F012412",
+            "pangle": "",
+            "topon": "n691eb9491beef"
           }
         }
       ]
     },
     {
-      "enable": false,
+      "enable": true,
       "scene_key": "in_back",
       "ad_list_beans": [
         {
@@ -93,11 +93,11 @@
           "type": "in_inter",
           "gm_id": "",
           "enable": true,
-          "placement_id": "n6a82946eb8a8a",
+          "placement_id": "2103AC9966218048719813E32F012412",
           "placement_ids": {
-            "tradplus": "081EC63EBF09EE6E67E9A269D74AE312",
-            "pangle": "983546256",
-            "topon": "n6a82946eb8a8a"
+            "tradplus": "2103AC9966218048719813E32F012412",
+            "pangle": "",
+            "topon": "n691eb9491beef"
           }
         }
       ]
@@ -111,11 +111,11 @@
           "type": "inter",
           "gm_id": "",
           "enable": true,
-          "placement_id": "n6a82946eb8a8a",
+          "placement_id": "2103AC9966218048719813E32F012412",
           "placement_ids": {
             "tradplus": "2103AC9966218048719813E32F012412",
-            "pangle": "983546235",
-            "topon": "n6a82946eb8a8a"
+            "pangle": "",
+            "topon": "n691eb9491beef"
           }
         }
       ]
@@ -129,18 +129,18 @@
           "type": "inter",
           "gm_id": "",
           "enable": true,
-          "placement_id": "n6a82946eb8a8a",
+          "placement_id": "2103AC9966218048719813E32F012412",
           "placement_ids": {
             "tradplus": "2103AC9966218048719813E32F012412",
-            "pangle": "983546247",
-            "topon": "n6a82946eb8a8a"
+            "pangle": "",
+            "topon": "n691eb9491beef"
           }
         }
       ]
     }
   ],
   "adsdk_init": {
-    "active_provider": "topon"
+    "active_provider": "tradplus"
   },
   "drama": {
     "switch_withdraw": true

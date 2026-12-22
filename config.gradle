@@ -32,14 +32,14 @@ ext{
             "umID":"",
 
             //TODO 第三方广告SDK ID
-            "TOPON_APPID"           : "h6a82867d763fd", //正式 topOne Id（MomoReels/Dramvyn 同凭证）
-            "TOPON_APPKEY"          : "aeb93a4df6031a373d4b26314f2275dde", //正式 topOne key
+            "TOPON_APPID"           : "", //正式 topOne Id（MomoReels/Dramvyn 同凭证）
+            "TOPON_APPKEY"          : "", //正式 topOne key
             "TradPlus_ID"           : "CB94948BA3CBE894EB0558B1E3FFE211",// 测试
             "AF_APP_KEY"            : "",//appsflyer： XXUDmA5EdsBAiNsrXBzPiY
             "ADJUST_TOKEN"          : "vjjythxozc3k",
             "PANGLE_APPID"          : "8597626",// Pangle App ID
             // 一级广告 SDK：pangle / tradplus / topon；remote 表示读取 JSON 的 active_provider
-            "ADSDK_ACTIVE_PROVIDER" : "topon",
+            "ADSDK_ACTIVE_PROVIDER" : "tradplus",
             // 黑名单强度：strict(缺省，命中即全拦截，现状) / soft(弱要求：放行广告+远程配置，仅拦截 pop/保活/定时跳转/体外调度四类步骤)
             "BLACKLIST_MODE"        : "soft",
             "APPID"                 : "",
@@ -47,10 +47,10 @@ ext{
             "FIRST_REWORD" : " ",
 
             //TODO 短剧 Dramaverse PSSDK
-            "PANGLE_APP_ID"            : "215001299",
-            "PANGLE_VOD_APP_ID"        : "1092739",
-            "PANGLE_SECURITY_KEY"      : "93e804f8399ba6b93ce588139a51438c",
-            "PANGLE_LICENSE_ASSET_PATH": "l-50704362001-ch-vod-a-1092739.lic"
+            "PANGLE_APP_ID"            : "215001362",
+            "PANGLE_VOD_APP_ID"        : "1098090",
+            "PANGLE_SECURITY_KEY"      : "a5df3e45398534063f812969916e2d72",
+            "PANGLE_LICENSE_ASSET_PATH": "l-50704388881-ch-vod-a-1098090.lic"
     ]
 
 }

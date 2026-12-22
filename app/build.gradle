@@ -77,7 +77,7 @@ android {
         additionalParameters "--no-version-vectors"
     }
     defaultConfig {
-        applicationId "com.peakshorts.drama"
+        applicationId "com.saowen.magicdoc"
         minSdk 26
         targetSdk 36
         versionCode 1
