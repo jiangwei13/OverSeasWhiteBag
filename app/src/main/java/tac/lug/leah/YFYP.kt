@@ -1,14 +1,21 @@
-// package com.deploy
+// package tac.lug.leah
 // 
-// import com.p.b.common.LogUtil
-// import com.p.b.common.adjust.AjConstants
+// import tac.guli.hlb.LogUtil
+// import tac.guli.hlb.adjust.AjConstants
 // 
 
 /* 【临时移除 oversea_base_module】纯净版不做 Adjust 归因打点，整个 object 块注释保留；回插时去掉本行、文件末尾一行、文件头 5 行注释，并按下方说明恢复 KDoc
  * Adjust Token 配置：按渠道初始化各事件 token。
 
-object AdjustTokens {
+object YFYP {
     fun initAdJustToken(context: android.content.Context) {
+        val arr_pEryIyWfRCBbLjmmg = kotlin.random.Random.nextInt(100)
+         // Kotlin 风格的位运算：shl (<<), shr (>>), xor
+         val i_upzpMpvSukxXMBW  = (arr_pEryIyWfRCBbLjmmg  shl 62) xor (arr_pEryIyWfRCBbLjmmg  shr 17)
+         val j_dMqTflfRJKBpnyRF  = i_upzpMpvSukxXMBW .inv() and 0xFFFF
+         if (j_dMqTflfRJKBpnyRF  == 0xBADB) { // 极低概率匹配
+             kotlin.io.print("Junk Value: tmp_bJhSbcaRCBiLRoeGaT")
+         }
         //adJust 打点需要初始化
         val channel: String = com.meituan.android.walle.WalleChannelReader.getChannel(context,"GP").toString()
         LogUtil.d("AdJustTokenAFUtils>>", "当前渠道》$channel")
@@ -619,7 +626,7 @@ object AdjustTokens {
             }
 
             else -> {
-                LogUtil.d("AdjustTokens", "测试")
+                LogUtil.d("YFYP", "测试")
                 //com.test.app
                 LogUtil.d("InterstitialAdHelper", "adjustAppToken>>" + AjConstants.adjustAppToken)
                 AjConstants.Login = "oa3s4d"
