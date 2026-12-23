@@ -1,5 +1,7 @@
 <resources>
     <string name="app_name" translatable="false">SpaceSaver</string>
+    <string name="privacy_agree">Agree and Continue</string>
+    <string name="privacy_disagree">Disagree and Exit</string>
 
     <string name="app_name_empty">Settings</string>
 </resources>

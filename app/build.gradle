@@ -87,6 +87,8 @@ android {
             abiFilters 'arm64-v8a'
         }
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+        buildConfigField "String", "PRIVACY_URL", "\"${rootProject.ext.appConfig["privacyUrl"]}\""
+        buildConfigField "String", "USER_URL", "\"${rootProject.ext.appConfig["userUrl"]}\""
     }
     packaging {
         resources {

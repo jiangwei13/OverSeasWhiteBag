@@ -25,17 +25,33 @@ class TheApplication : Application() {
     companion object {
         @JvmStatic
         var insApp: TheApplication? = null
+
+        /** SDK 初始化是否已执行；保证只执行一次 */
+        @Volatile
+        private var sdkInitialized = false
+
+        /**
+         * 【隐私合规】只有在用户同意隐私政策后才允许初始化广告/归因等 SDK。
+         * 在 SplashActivity 的隐私弹窗"同意"回调（或已同意用户的首启）调用，幂等。
+         */
+        @JvmStatic
+        fun initSdkAfterPrivacyAgreed(app: Application) {
+            if (sdkInitialized) return
+            sdkInitialized = true
+            // 【回插 oversea_base_module 时恢复下列调用；当前分支模块已移除，故为空实现】
+            // OverseaAppInitializer.init(app, app as OverseaAppHost)
+            // AdLifecycleInstaller.install(app)
+            // APPContext.setApplication(app)
+        }
     }
 
     override fun onCreate() {
         super.onCreate()
         insApp = this
-        //【临时移除 oversea_base_module】随模块移除的初始化（回插时恢复）：
-        // - OverseaAppInitializer.init(this, this)  海外公共初始化（归因/广告/跳转/生命周期监听）
-        // - AdLifecycleInstaller.install(this)       返回广告所需的生命周期监听
-        // - APPContext.setApplication(this)          白包 context 容器
         // 统一安装各工具页的自定义 UI(按 ToolType 区分;未注册的工具用功能层默认 UI)
         ToolUiInstaller.installAll()
+        // 【隐私合规】不再在此处初始化任何 SDK；同意后由 SplashActivity 统一调用
+        // initSdkAfterPrivacyAgreed（已同意用户也会经 SplashActivity 的该入口）。
 
         //获取当前渠道名
         val channel = BuildConfig.CHANNEL   // "RY" 或 "HW"
@@ -59,12 +75,11 @@ class TheApplication : Application(), OverseaAppHost {
     override fun onCreate() {
         super.onCreate()
         insApp = this
-        // 原生 Application 需要主动触发海外公共初始化。
-        OverseaAppInitializer.init(this, this)
-        // 安装返回广告所需的 Activity 生命周期监听。
-        AdLifecycleInstaller.install(this)
-        // 保证白包有 context
-        APPContext.setApplication(this)
+        // 【隐私合规】SDK 初始化等到用户在首启隐私弹窗点击"同意"后再执行（initSdkAfterPrivacyAgreed）。
+        // 同意后由 SplashActivity 调用：
+        //   OverseaAppInitializer.privacyGateEnabled = true
+        //   OverseaAppInitializer.init(app, app)
+        //   OverseaAppInitializer.markPrivacyAgreed()
         // 统一安装各工具页的自定义 UI(按 ToolType 区分;未注册的工具用功能层默认 UI)
         ToolUiInstaller.installAll()
     }

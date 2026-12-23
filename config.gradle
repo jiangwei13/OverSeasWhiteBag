@@ -10,12 +10,12 @@ ext{
     appConfig = [
 
             //TODO 隐私协议
-            "privacyUrl": "https://sites.google.com/view/readerpdf/home/privacy",
-            "userUrl"   : "https://sites.google.com/view/readerpdf/home/terms",
+            "privacyUrl": "http://easytol.top/privacy-policy.html",
+            "userUrl"   : "http://easytol.top/terms.html",
             "VERSIONNAME":android.versionName,
 
             //TODO 接口环境  日志log开关
-            "logSwitch"    : true,
+            "logSwitch"    : false,
 
             "ad_LiveTime":"2026-07-16 18:00:00",
             "ad_huawei_LiveTime":"2025-12-06 10:00:00",
