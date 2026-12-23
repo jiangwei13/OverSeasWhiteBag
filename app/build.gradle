@@ -77,7 +77,7 @@ android {
         additionalParameters "--no-version-vectors"
     }
     defaultConfig {
-        applicationId "com.hjkl.smallpdf"
+        applicationId "com.saowen.magicdoc"
         minSdk 26
         targetSdk 36
         versionCode 1
@@ -102,15 +102,15 @@ android {
     ndkVersion "28.0.12433566"
     signingConfigs {
         release {
-            keyAlias 'smallpdf'
+            keyAlias 'magicdoc'
             keyPassword '123456'
-            storeFile file('smallpdf.jks')
+            storeFile file('magicdoc.jks')
             storePassword '123456'
         }
         debug {
-            keyAlias 'smallpdf'
+            keyAlias 'magicdoc'
             keyPassword '123456'
-            storeFile file('smallpdf.jks')
+            storeFile file('magicdoc.jks')
             storePassword '123456'
         }
     }
