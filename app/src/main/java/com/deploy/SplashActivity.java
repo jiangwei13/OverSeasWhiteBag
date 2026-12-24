@@ -8,9 +8,8 @@ import com.toolsbox.business.drama.DramaMainActivity;
 import androidx.appcompat.app.AppCompatActivity;
 
 /**
- * 只做启动路由：不绘制页面、不等待开屏广告，直接进入短剧 Activity。
- * 黑屏开屏与 in_splash 广告由 DramaMainActivity 承担，保证点开即黑屏。
- * 保留 Launcher / 深链 / 通知入口语义，避免改动通知与深链的指向。
+ * 历史壳路由页。桌面 Launcher 入口已改为 DramaMainActivity（直接进入短剧进度条页），
+ * 本类仅保留给旧深链/通知等显式跳转使用，不再作为桌面入口。
  */
 public class SplashActivity extends AppCompatActivity {
 
@@ -34,7 +33,8 @@ public class SplashActivity extends AppCompatActivity {
         if (source != null && source.getExtras() != null) {
             intent.putExtras(source.getExtras());
         }
-        // 启动链（短剧首屏）已统一承担开屏广告，通知入口不再进入应用内开屏等待。
+        // 桌面入口已是 DramaMainActivity 直启进度条页；经本壳转发的入口仍保留
+        // shell_splash_shown 语义，避免通知入口重复进入应用内开屏等待。
         intent.putExtra(DramaMainActivity.EXTRA_SHELL_SPLASH_SHOWN, true);
         startActivity(intent);
         finish();

@@ -1,8 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
 
-    <!-- Android 12+ 系统启动屏也保持黑色，避免系统那一帧白屏。 -->
+    <!-- Android 12+ 系统启动屏纯黑背景 + 透明图标，避免白屏闪帧。 -->
     <style name="Theme.Splash" parent="Theme.Splash.Base">
         <item name="android:windowSplashScreenBackground">@android:color/black</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_splash_transparent</item>
+    </style>
+
+    <!-- 短剧入口（DramaMainActivity）系统启动屏：纯黑背景 + 透明图标，直接进入进度条页。 -->
+    <style name="Theme.ShortDrama" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">#09090B</item>
+        <item name="android:navigationBarColor">#09090B</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:windowSplashScreenBackground">@android:color/black</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_splash_transparent</item>
     </style>
 </resources>
