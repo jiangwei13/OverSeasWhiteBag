@@ -13,6 +13,7 @@ import androidx.appcompat.app.AppCompatActivity;
  */
 public class SplashActivity extends AppCompatActivity {
 
+    //开屏页面启动8秒
     private boolean hasEnteredMain;
 
     @Override

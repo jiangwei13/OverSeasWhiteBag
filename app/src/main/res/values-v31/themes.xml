@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
 
-    <!-- Android 12+ 系统启动屏纯黑背景 + 透明图标，避免白屏闪帧。 -->
+    <!-- Android 12+ 系统启动屏纯黑背景 + 应用图标，点按图标后立即有 logo 反馈。 -->
     <style name="Theme.Splash" parent="Theme.Splash.Base">
         <item name="android:windowSplashScreenBackground">@android:color/black</item>
-        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_splash_transparent</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_splash_logo_framed</item>
     </style>
 
-    <!-- 短剧入口（DramaMainActivity）系统启动屏：纯黑背景 + 透明图标，直接进入进度条页。 -->
+    <!-- 短剧入口（DramaMainActivity）系统启动屏：纯黑背景 + 应用图标。 -->
     <style name="Theme.ShortDrama" parent="android:style/Theme.Material.Light.NoActionBar">
-        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowBackground">@android:color/black</item>
         <item name="android:fontFamily">sans</item>
         <item name="android:windowLightStatusBar">false</item>
         <item name="android:statusBarColor">#09090B</item>
         <item name="android:navigationBarColor">#09090B</item>
         <item name="android:windowActionModeOverlay">true</item>
         <item name="android:windowSplashScreenBackground">@android:color/black</item>
-        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_splash_transparent</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_splash_logo_framed</item>
     </style>
 </resources>
