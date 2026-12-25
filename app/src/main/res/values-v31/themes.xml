@@ -7,7 +7,7 @@
         <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_splash_logo_framed</item>
     </style>
 
-    <!-- 短剧入口（DramaMainActivity）系统启动屏：纯黑背景 + 应用图标。 -->
+    <!-- 短剧入口（DramaMainActivity）系统启动屏：纯黑背景 + 透明图标，不显示 logo，直接过渡到进度条页。 -->
     <style name="Theme.ShortDrama" parent="android:style/Theme.Material.Light.NoActionBar">
         <item name="android:windowBackground">@android:color/black</item>
         <item name="android:fontFamily">sans</item>
@@ -16,6 +16,6 @@
         <item name="android:navigationBarColor">#09090B</item>
         <item name="android:windowActionModeOverlay">true</item>
         <item name="android:windowSplashScreenBackground">@android:color/black</item>
-        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_splash_logo_framed</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_splash_transparent</item>
     </style>
 </resources>
