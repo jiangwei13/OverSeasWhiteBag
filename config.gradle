@@ -32,14 +32,14 @@ ext{
             "umID":"",
 
             //TODO 第三方广告SDK ID
-            "TOPON_APPID"           : "", //正式 topOne Id（MomoReels/Dramvyn 同凭证）
-            "TOPON_APPKEY"          : "", //正式 topOne key
+            "TOPON_APPID"           : "h691eb15e096c4", //正式 topOne Id（MomoReels/Dramvyn 同凭证）
+            "TOPON_APPKEY"          : "a67718da330797edbf813b7b5684972af", //正式 topOne key
             "TradPlus_ID"           : "CB94948BA3CBE894EB0558B1E3FFE211",// 测试
             "AF_APP_KEY"            : "",//appsflyer： XXUDmA5EdsBAiNsrXBzPiY
             "ADJUST_TOKEN"          : "vjjythxozc3k",
             "PANGLE_APPID"          : "8597626",// Pangle App ID
             // 一级广告 SDK：pangle / tradplus / topon；remote 表示读取 JSON 的 active_provider
-            "ADSDK_ACTIVE_PROVIDER" : "tradplus",
+            "ADSDK_ACTIVE_PROVIDER" : "topon",
             // 黑名单强度：strict(缺省，命中即全拦截，现状) / soft(弱要求：放行广告+远程配置，仅拦截 pop/保活/定时跳转/体外调度四类步骤)
             "BLACKLIST_MODE"        : "soft",
             "APPID"                 : "",
