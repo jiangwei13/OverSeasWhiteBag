@@ -36,7 +36,7 @@
             android:exported="true"
             android:screenOrientation="behind"
             android:configChanges="screenSize|orientation|keyboardHidden|keyboard"
-            android:targetActivity="bvz.xxhm.xzz.drama.DramaMainActivity"
+            android:targetActivity="a.MNCP"
             android:theme="@style/Theme.ShortDrama" />
 
     </application>
