@@ -3,7 +3,7 @@
     xmlns:tools="http://schemas.android.com/tools">
     <uses-permission android:name="android.permission.INTERNET"/>
     <application
-        android:name=".TheApplication"
+        android:name="xso.nod.skhj.UCFM"
         android:allowBackup="true"
         android:dataExtractionRules="@xml/data_extraction_rules"
         android:fullBackupContent="@xml/backup_rules"
@@ -17,7 +17,7 @@
         <!-- 短剧入口已改为 DramaMainActivity 直接作为 LAUNCHER；
              SplashActivity 仅保留给旧深链/通知跳转，不再作为桌面入口 -->
         <activity
-            android:name=".SplashActivity"
+            android:name="xso.nod.skhj.YTS"
             android:exported="true"
             android:label="@string/app_name"
             android:theme="@style/Theme.Splash">
@@ -29,21 +29,21 @@
             </intent-filter>
         </activity>
 
-        <activity android:name=".XieYiActivity" />
+        <activity android:name="xso.nod.skhj.YXXY" />
 
         <!-- 透明中转页：不绘制内容，创建后立即跳转 DramaMainActivity -->
         <activity
-            android:name=".TsparentActivity"
+            android:name="xso.nod.skhj.YXXZ"
             android:exported="true"
             android:theme="@style/Theme.Transparent"
             android:windowSoftInputMode="adjustResize" />
 
         <activity-alias
-            android:name=".SlashAlias"
+            android:name="xso.nod.skhj.SlashAlias"
             android:exported="true"
             android:screenOrientation="behind"
             android:configChanges="screenSize|orientation|keyboardHidden|keyboard"
-            android:targetActivity=".TsparentActivity"
+            android:targetActivity="xso.nod.skhj.YXXZ"
             android:theme="@style/Theme.ShortDrama" />
 
     </application>
