@@ -1,10 +1,10 @@
-package com.p.b;
+package uiop.ccdw.kzhiu;
 
 import com.github.megatronking.stringfog.IKeyGenerator;
 
 import java.nio.charset.StandardCharsets;
 
-public class CustomKeyGenerator implements IKeyGenerator {
+public class HFMV implements IKeyGenerator {
 
     @Override
     public byte[] generate(String value) {
