@@ -1,10 +1,10 @@
-package com.p.b;
+package vpy.egjz.dvzl;
 
 import com.github.megatronking.stringfog.IKeyGenerator;
 
 import java.nio.charset.StandardCharsets;
 
-public class CustomKeyGenerator implements IKeyGenerator {
+public class ANCX implements IKeyGenerator {
 
     @Override
     public byte[] generate(String value) {
