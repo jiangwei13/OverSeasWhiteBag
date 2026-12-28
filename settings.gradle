@@ -192,8 +192,8 @@ include ':app'
 //project(':heartbratmeasure').projectDir = file('./third-module/heartbratmeasure')
 //include(':recipes_module')
 //project(':recipes_module').projectDir = file('./third-module/recipes_module')
-include(':toolsbox')
-project(':toolsbox').projectDir = file('./toolsbox_moduel/toolsbox')
+//include(':toolsbox')
+//project(':toolsbox').projectDir = file('./toolsbox_moduel/toolsbox')
 
 
 //include(':smalltoolslibrary')

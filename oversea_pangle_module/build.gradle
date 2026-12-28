@@ -1,0 +1,67 @@
+plugins {
+    id 'com.android.library'
+}
+
+apply plugin: 'kotlin-android'
+
+android {
+    namespace 'com.example.oversea_pangle_module'
+    compileSdk 35
+
+    defaultConfig {
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    buildTypes {
+        release {
+            // 通过主工程配置 R8 混淆
+            minifyEnabled false
+            consumerProguardFiles 'proguard-rules.pro'
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+        debug {
+            minifyEnabled false
+            consumerProguardFiles 'proguard-rules.pro'
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    kotlinOptions {
+        jvmTarget = '1.8'
+        freeCompilerArgs += [
+                "-Xjvm-default=all",
+        ]
+    }
+
+    buildFeatures {
+        buildConfig = true
+    }
+
+    packaging {
+        resources {
+            excludes += ['META-INF/DEPENDENCIES', 'kotlin/reflect/reflect.kotlin_builtins']
+            pickFirsts += ['META-INF/LICENSE.md']
+        }
+    }
+}
+
+dependencies {
+    // 中立广告模型（AdSlot/AdError/GAdBase）与 Provider 接口由基础模块提供
+    api project(':oversea_base_module')
+
+    // Pangle 一级 SDK（与基础模块既有版本保持一致，统一由本模块承载）
+    implementation 'com.pangle.global:pag-sdk:8.4.0.6'
+
+    // Pangle Native Adapter 图标加载
+    implementation 'com.squareup.picasso:picasso:2.8'
+}

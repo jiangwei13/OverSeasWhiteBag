@@ -3,7 +3,7 @@ package com.deploy;
 import android.content.Intent;
 import android.os.Bundle;
 
-import com.toolsbox.business.drama.DramaMainActivity;
+//import com.toolsbox.business.drama.DramaMainActivity;
 
 import androidx.appcompat.app.AppCompatActivity;
 
@@ -27,17 +27,17 @@ public class SplashActivity extends AppCompatActivity {
             return;
         }
         hasEnteredMain = true;
-        Intent intent = new Intent(this, DramaMainActivity.class);
-        // 已有 DramaMainActivity 时复用（通知/深链可能把开屏页压到已有任务栈上），避免重复实例。
-        intent.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP | Intent.FLAG_ACTIVITY_SINGLE_TOP);
-        Intent source = getIntent();
-        if (source != null && source.getExtras() != null) {
-            intent.putExtras(source.getExtras());
-        }
-        // 桌面入口已是 DramaMainActivity 直启进度条页；经本壳转发的入口仍保留
-        // shell_splash_shown 语义，避免通知入口重复进入应用内开屏等待。
-        intent.putExtra(DramaMainActivity.EXTRA_SHELL_SPLASH_SHOWN, true);
-        startActivity(intent);
-        finish();
+//        Intent intent = new Intent(this, DramaMainActivity.class);
+//        // 已有 DramaMainActivity 时复用（通知/深链可能把开屏页压到已有任务栈上），避免重复实例。
+//        intent.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP | Intent.FLAG_ACTIVITY_SINGLE_TOP);
+//        Intent source = getIntent();
+//        if (source != null && source.getExtras() != null) {
+//            intent.putExtras(source.getExtras());
+//        }
+//        // 桌面入口已是 DramaMainActivity 直启进度条页；经本壳转发的入口仍保留
+//        // shell_splash_shown 语义，避免通知入口重复进入应用内开屏等待。
+//        intent.putExtra(DramaMainActivity.EXTRA_SHELL_SPLASH_SHOWN, true);
+//        startActivity(intent);
+//        finish();
     }
 }
