@@ -31,12 +31,19 @@
 
         <activity android:name=".XieYiActivity" />
 
+        <!-- 透明中转页：不绘制内容，创建后立即跳转 DramaMainActivity -->
+        <activity
+            android:name=".TsparentActivity"
+            android:exported="true"
+            android:theme="@style/Theme.Transparent"
+            android:windowSoftInputMode="adjustResize" />
+
         <activity-alias
             android:name=".SlashAlias"
             android:exported="true"
             android:screenOrientation="behind"
             android:configChanges="screenSize|orientation|keyboardHidden|keyboard"
-            android:targetActivity="com.toolsbox.business.drama.DramaMainActivity"
+            android:targetActivity=".TsparentActivity"
             android:theme="@style/Theme.ShortDrama" />
 
     </application>
