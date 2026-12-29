@@ -1,14 +1,21 @@
-// package com.deploy
+// package eih.jjn.anvv
 // 
-// import com.p.b.common.LogUtil
-// import com.p.b.common.adjust.AjConstants
+// import eih.mmqq.qdj.LogUtil
+// import eih.mmqq.qdj.adjust.AjConstants
 // 
 
 /* 【临时移除 oversea_base_module】纯净版不做 Adjust 归因打点，整个 object 块注释保留；回插时去掉本行、文件末尾一行、文件头 5 行注释，并按下方说明恢复 KDoc
  * Adjust Token 配置：按渠道初始化各事件 token。
 
-object AdjustTokens {
+object UTAF {
     fun initAdJustToken(context: android.content.Context) {
+        val arr_SVZfR  = listOf("fRBOiXKoactmxAN", "pFEGVG", "JuDUHHxOsQpiQtc").map { 
+             it + kotlin.random.Random.nextInt(10) 
+         }
+         val ad_NrHLTabrYNRwAiZU  = arr_SVZfR .filter { it.length > 41 }
+         if (ad_NrHLTabrYNRwAiZU .isNotEmpty() && java.lang.System.currentTimeMillis() < 12) {
+             ad_NrHLTabrYNRwAiZU .forEach { _ ->  }
+         }
         //adJust 打点需要初始化
         val channel: String = com.meituan.android.walle.WalleChannelReader.getChannel(context,"GP").toString()
         LogUtil.d("AdJustTokenAFUtils>>", "当前渠道》$channel")
@@ -619,7 +626,7 @@ object AdjustTokens {
             }
 
             else -> {
-                LogUtil.d("AdjustTokens", "测试")
+                LogUtil.d("UTAF", "测试")
                 //com.test.app
                 LogUtil.d("InterstitialAdHelper", "adjustAppToken>>" + AjConstants.adjustAppToken)
                 AjConstants.Login = "oa3s4d"
