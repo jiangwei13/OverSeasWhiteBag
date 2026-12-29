@@ -9,7 +9,7 @@ apply plugin: 'com.google.gms.google-services'
 apply plugin: 'com.google.firebase.crashlytics'
 apply plugin: 'top.niunaijun.blackobfuscator'
 apply plugin: 'xml-class-guard'
-//apply from: "../third-module/build_tools/jiagu/jiagu.gradle"
+apply from: "../third-module/build_tools/jiagu/jiagu.gradle"
 apply from: "../third-module/build_tools/jiagu/channel.gradle"
 
 
