@@ -74,7 +74,7 @@
           "key": "one_function_inter",
           "type": "in_inter",
           "gm_id": "",
-          "enable": false,
+          "enable": true,
           "placement_id": "n691eb9491beef",
           "placement_ids": {
             "tradplus": "",

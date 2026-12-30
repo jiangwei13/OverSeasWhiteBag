@@ -80,8 +80,8 @@ android {
         applicationId "com.saowen.magicdoc"
         minSdk 26
         targetSdk 36
-        versionCode 3
-        versionName "1.0.3"
+        versionCode 4
+        versionName "1.0.4"
         ndk {
             // MMKV 2.x 仅支持 64 位，最终包不再向 32 位设备交付。
             abiFilters 'arm64-v8a'
