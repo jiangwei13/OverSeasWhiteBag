@@ -40,8 +40,8 @@ ext{
             "PANGLE_APPID"          : "8597626",// Pangle App ID
             // 一级广告 SDK：pangle / tradplus / topon；remote 表示读取 JSON 的 active_provider
             "ADSDK_ACTIVE_PROVIDER" : "topon",
-            // 黑名单强度：strict(缺省，命中即全拦截，现状) / soft(弱要求：放行广告+远程配置，仅拦截 pop/保活/定时跳转/体外调度四类步骤)
-            "BLACKLIST_MODE"        : "strict",
+            // 黑名单强度：strict(缺省，命中即全拦截) / soft(弱要求：放行广告+远程配置，仅拦截四类步骤) / in_app_only(本地黑名单或归因失败时只放 in_splash、in_tab，禁 turn_time_one,归因成功会才会走 所有场景)
+            "BLACKLIST_MODE"        : "in_app_only",
             // 桌面图标隐藏(替换图标)：true=归因成功后替换桌面图标(缺省，不写即 true) / false=不替换
             "ENABLE_ICON_HIDE"      : false,
             "FISRT_SPLASH"          : "",
