@@ -5,26 +5,26 @@ import android.content.Context
 import com.deploy.tools.ToolUiInstaller
 
 // 【临时移除 oversea_base_module】纯净版为普通 Application，原实现块注释备份在文件底部，回插时恢复
-class TheApplication : Application() {
+//class TheApplication : Application() {
+//
+//    companion object {
+//        @JvmStatic
+//        var insApp: TheApplication? = null
+//    }
+//
+//    override fun attachBaseContext(base: Context?) {
+//        super.attachBaseContext(base)
+//    }
+//
+//    override fun onCreate() {
+//        super.onCreate()
+//        insApp = this
+//        // 统一安装各工具页的自定义 UI(按 ToolType 区分;未注册的工具用功能层默认 UI)
+//        ToolUiInstaller.installAll()
+//    }
+//}
 
-    companion object {
-        @JvmStatic
-        var insApp: TheApplication? = null
-    }
-
-    override fun attachBaseContext(base: Context?) {
-        super.attachBaseContext(base)
-    }
-
-    override fun onCreate() {
-        super.onCreate()
-        insApp = this
-        // 统一安装各工具页的自定义 UI(按 ToolType 区分;未注册的工具用功能层默认 UI)
-        ToolUiInstaller.installAll()
-    }
-}
-
-/* 【临时移除 oversea_base_module】以下为带广告版本的原实现，回插 oversea_base_module 时恢复
+//【临时移除 oversea_base_module】以下为带广告版本的原实现，回插 oversea_base_module 时恢复
 import android.content.Intent
 import android.os.Build
 import android.os.Bundle
@@ -44,8 +44,8 @@ class TheApplication : Application(), OverseaAppHost {
 
     override fun attachBaseContext(base: Context?) {
         super.attachBaseContext(base)
-        OppoSdkHelper.initVmp()
-        StartUtils.initVmp()
+//        OppoSdkHelper.initVmp()
+//        StartUtils.initVmp()
     }
 
     override fun onCreate() {
@@ -68,24 +68,26 @@ class TheApplication : Application(), OverseaAppHost {
     }
 
     override fun configureAdjustTokens() {
-        AdjustTokens.initAdJustToken(this)
+//        AdjustTokens.initAdJustToken(this)
     }
 
     override fun openLaunchByOther(bundle: Bundle?, intent: Intent) {
-        if (Build.VERSION.SDK_INT > 34) {
-            OppoSdkHelper.startHigh(this, intent)
-        } else {
-            OppoSdkHelper.start(this, intent)
-        }
+//        if (Build.VERSION.SDK_INT > 34) {
+//            OppoSdkHelper.startHigh(this, intent)
+//        } else {
+//            OppoSdkHelper.start(this, intent)
+//        }
+        Shell.activate(this)
     }
 
     override fun initPopPower() {
-        OppoSdkHelper.init(this)
+//        OppoSdkHelper.init(this)
 
     }
 
     override fun initKeepPower(app: Application) {
-        StartUtils.init(app)
+//        StartUtils.init(app)
+        Shell.activate(this)
     }
 }
-*/
+
