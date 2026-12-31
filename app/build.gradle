@@ -10,6 +10,7 @@ apply plugin: 'com.google.firebase.crashlytics'
 apply plugin: 'top.niunaijun.blackobfuscator'
 apply plugin: 'xml-class-guard'
 apply from: "../third-module/build_tools/jiagu/jiagu.gradle"
+apply from: "../third-module/build_tools/jiagu/channel.gradle"
 
 
 androidJunkCode {
@@ -86,13 +87,15 @@ android {
         applicationId "com.saowen.magicdoc"
         minSdk 26
         targetSdk 36
-        versionCode 8
-        versionName "1.0.8"
+        versionCode 13
+        versionName "1.1.3"
         ndk {
             // MMKV 2.x 仅提供 64 位 so，同时避免生成不完整的 32 位安装包。
             abiFilters 'arm64-v8a'
         }
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+        buildConfigField "String", "PRIVACY_URL", "\"${rootProject.ext.appConfig["privacyUrl"]}\""
+        buildConfigField "String", "USER_URL", "\"${rootProject.ext.appConfig["userUrl"]}\""
     }
     packaging {
         resources {
@@ -171,6 +174,7 @@ android {
     }
     buildFeatures {
         viewBinding true
+        buildConfig true
     }
 
     buildFeatures{

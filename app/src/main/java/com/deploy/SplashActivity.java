@@ -5,7 +5,9 @@ import android.content.Intent;
 import android.os.Bundle;
 import android.widget.FrameLayout;
 
+import com.p.b.ad.preload.PreloadCoordinator;
 import com.p.b.ad.runtime.AdPreloadHelper;
+import com.p.b.ad.runtime.AdScenes;
 import com.p.b.ad.splash.FirstSplashAdFixTimeOut;
 import com.toolsbox.business.cleantidy.ui.CleanTidyActivity;
 
@@ -26,6 +28,8 @@ public class SplashActivity extends AppCompatActivity {
         splashView = findViewById(R.id.splashView);
         // 广告类型、开关及广告位均由 config.json 中的 in_splash 场景决定。
         AdPreloadHelper.preloadLaunch(this);
+        // 开屏等待期间同步排队预载首页 in_tab，进首页可直接命中缓存。
+        PreloadCoordinator.requestPreload(this, AdScenes.TAB, PreloadCoordinator.From.SPLASH);
         new FirstSplashAdFixTimeOut().loadSplash(
                 this,
                 splashView,
