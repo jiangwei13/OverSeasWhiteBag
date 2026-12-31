@@ -1,0 +1,12 @@
+[submodule "third-module"]
+	path = third-module
+	url = git@github.com:shendoushi456/third-module
+	branch = master_overseas
+[submodule "oversea_base_module"]
+	path = oversea_base_module
+	url = git@github3.com:jiangwei13/oversea_base_module.git
+	branch = gp_ad_common
+[submodule "toolsbox_moduel"]
+	path = toolsbox_moduel
+	url = git@github.com:shendoushi456/toolsbox_moduel
+	branch = gp_cleantity_clean_ad
